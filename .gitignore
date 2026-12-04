@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp*/
+*.egg-info/
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Raw dataset (download separately, see README)
+CICIOT23/
+*.csv.gz
+
+# Large or regenerated artefacts
+results/**/kernels/
+results/**/checkpoints/
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.joblib
+# Sampled clean splits are tracked on purpose; other NPZ files are not
+*.npz
+!results/clean_data_validation/**/*.npz
+!results/clean_revalidation/e1_rare_seed*/data/clean_encoded_splits.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,42 @@
+# QFL-IDS: Privacy (DP) Experiment Configuration
+
+name: privacy_dp_sweep
+
+seeds: [42, 123, 2026]
+
+data:
+  n_train_quantum: 200
+  n_test_quantum: 80
+  n_val_quantum: 60
+  task: binary
+  n_pca_components: 4
+  random_seed: 42
+  check_leakage: true
+
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  noise_enabled: false
+  n_shots: 0
+
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: true
+
+federated:
+  n_clients: 3
+  n_rounds: 3
+  partition_type: dirichlet
+  dirichlet_alpha: 0.5
+  aggregation: fed_class_noise
+  kernel_subsample: 40
+  checkpoint_every: 0
+
+privacy:
+  mode: dp
+  # Explicit reproducible research setting; use secure for deployment pilots.
+  dp_randomness_mode: simulation
+  dp_epsilon: 4.0
+  dp_delta: 1.0e-5
+  dp_clip_norm: 1.0

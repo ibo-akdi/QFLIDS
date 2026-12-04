@@ -1,0 +1,313 @@
+{
+  "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed42_clip_only",
+  "seed": 42,
+  "condition": "clip_only",
+  "class_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "test_metrics": {
+    "accuracy": 0.156,
+    "balanced_accuracy": 0.23235156463483334,
+    "macro_f1_fixed_9": 0.12669860232719476,
+    "weighted_f1": 0.0912630628782952,
+    "per_class": {
+      "Benign": {
+        "precision": 0.18181818181818182,
+        "recall": 0.02,
+        "f1": 0.036036036036036036,
+        "support": 100
+      },
+      "DDoS": {
+        "precision": 0.4,
+        "recall": 0.012743362831858408,
+        "f1": 0.02469982847341338,
+        "support": 2825
+      },
+      "DoS": {
+        "precision": 0.13410645257210824,
+        "recall": 0.9001996007984032,
+        "f1": 0.2334368530020704,
+        "support": 501
+      },
+      "Mirai": {
+        "precision": 0.17966101694915254,
+        "recall": 0.17666666666666667,
+        "f1": 0.1781512605042017,
+        "support": 300
+      },
+      "Recon": {
+        "precision": 0.29963235294117646,
+        "recall": 0.3598233995584989,
+        "f1": 0.32698094282848544,
+        "support": 453
+      },
+      "Spoofing": {
+        "precision": 0.43137254901960786,
+        "recall": 0.11,
+        "f1": 0.1752988047808765,
+        "support": 200
+      },
+      "Web": {
+        "precision": 0.29411764705882354,
+        "recall": 0.023094688221709007,
+        "f1": 0.042826552462526764,
+        "support": 433
+      },
+      "BruteForce": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 100
+      },
+      "Malware": {
+        "precision": 0.07026143790849673,
+        "recall": 0.48863636363636365,
+        "f1": 0.12285714285714287,
+        "support": 88
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        9,
+        0,
+        3,
+        44,
+        12,
+        2,
+        0,
+        28
+      ],
+      [
+        0,
+        36,
+        2651,
+        125,
+        1,
+        0,
+        0,
+        0,
+        12
+      ],
+      [
+        0,
+        6,
+        451,
+        44,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        240,
+        53,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        3,
+        19,
+        21,
+        60,
+        163,
+        5,
+        11,
+        0,
+        171
+      ],
+      [
+        3,
+        15,
+        0,
+        6,
+        68,
+        22,
+        2,
+        0,
+        84
+      ],
+      [
+        3,
+        3,
+        0,
+        2,
+        181,
+        12,
+        10,
+        0,
+        222
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        44,
+        0,
+        7,
+        0,
+        47
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        43,
+        0,
+        2,
+        0,
+        43
+      ]
+    ],
+    "n_test": 5000
+  },
+  "validation_selected": {
+    "round": 5,
+    "macro_f1_fixed_9": 0.13295198914315393,
+    "balanced_accuracy": 0.23436200521306905,
+    "selected_model_state_hash_12": "cb941ac00333"
+  },
+  "round_metrics": [
+    {
+      "round": 1,
+      "validation_macro_f1_fixed_9": 0.0971311948514959,
+      "validation_balanced_accuracy": 0.21578408195429472,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7213,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 19576,
+      "round_runtime_sec": 7.827461499997298
+    },
+    {
+      "round": 2,
+      "validation_macro_f1_fixed_9": 0.11766398715684935,
+      "validation_balanced_accuracy": 0.2276792750197006,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7213,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 39152,
+      "round_runtime_sec": 0.025614799989853054
+    },
+    {
+      "round": 3,
+      "validation_macro_f1_fixed_9": 0.12075322708321133,
+      "validation_balanced_accuracy": 0.2312161085565341,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7213,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 58728,
+      "round_runtime_sec": 0.027416299999458715
+    },
+    {
+      "round": 4,
+      "validation_macro_f1_fixed_9": 0.12371839769228823,
+      "validation_balanced_accuracy": 0.22982364758960502,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7213,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 78304,
+      "round_runtime_sec": 0.027480500008095987
+    },
+    {
+      "round": 5,
+      "validation_macro_f1_fixed_9": 0.13295198914315393,
+      "validation_balanced_accuracy": 0.23436200521306905,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7213,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 97880,
+      "round_runtime_sec": 0.026090200000908226
+    }
+  ],
+  "privacy_dispatch": {
+    "dispatch": "clip",
+    "clipping": true,
+    "gaussian_noise": false,
+    "target_epsilon": null,
+    "target_delta": null,
+    "privacy_accounting": null,
+    "clip_norm": 1.0,
+    "sigma": null,
+    "rng_mode": null
+  },
+  "communication": {
+    "upload_bytes": 38621,
+    "download_bytes": 61815,
+    "total_bytes": 100436,
+    "measurement": "serialized in-process message accounting; not a physical network measurement"
+  },
+  "runtime": {
+    "training_rounds_sec_sum": 7.934063299995614,
+    "end_to_end_sec": 32.67293050000444
+  },
+  "checkpoint": {
+    "path": "selected_validation_checkpoint_round_05.pkl",
+    "file_sha256": "28eb41f15d9ce533ae2a36dbb458b4c8178b9a73324fb2966ce0accdff0ec9b5",
+    "selected_model_state_hash_12": "cb941ac00333",
+    "final_test_model_state_hash_12": "cb941ac00333",
+    "selected_state_matches_final_test_state": true,
+    "public_distribution_warning": "Checkpoint/model and validation-selected metadata are not covered by end-to-end DP accounting."
+  },
+  "provenance": {
+    "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed42_clip_only",
+    "seed": 42,
+    "condition": "clip_only",
+    "config_sha256": "e222620276406a5dd8984b45c8e382d7828b19deb33a2d5cb7a32e71ee175e7f",
+    "clean_manifest_sha256": "974ea39c0640e9700eb15677a4fee2625258ff5231ee4fb7e5b47ef5c129db0f",
+    "e1_manifest_sha256": "641d5e329ffa78657e2503efbdb7414f4607405e637a5fd6ce616e8f17fe005f",
+    "e1_preprocessor_sha256": "eeb9e61955c470e70157e6cb5c5920f3bbefe00c56da22c2f344e2fc2f4d1644",
+    "dataset_fingerprint_sha256": "d814820f2c10c6aff21abe3cd8f375e204597ad72c06d6b1b58f6c166675d864",
+    "partition_fingerprint_sha256": "b397a5a0c2159a176cddcb326ba0f2d718702d4cdcc75087c905aa5cea2fc7e3",
+    "landmark_sha256": "1d85d5f96f74829a187826efacf11e5d250c7cab3cee78b3ad70e4e2db1e017a",
+    "nystrom_transform_sha256": "95224be3d07dff32a14fbee2286f08f976645112043bc01657b8c1f0ebcb9dd3",
+    "initial_model_state_hash": "3fdab9c0e489",
+    "e3_alpha1_reference_sha256": "b5e796c4a333176566c8a2722b7acb0a30fa23136d1a11b9899e4fd4f62f638f",
+    "effective_nystrom_rank": 16,
+    "aggregation": "uniform",
+    "clients_per_round": 3
+  },
+  "client_private_diagnostics_persisted": false,
+  "test_used_for_checkpoint_selection": false,
+  "legacy_cache_used": false
+}

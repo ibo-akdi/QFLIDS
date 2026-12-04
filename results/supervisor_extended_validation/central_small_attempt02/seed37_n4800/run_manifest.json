@@ -1,0 +1,771 @@
+{
+  "status": "COMPLETED",
+  "output": "results\\supervisor_extended_validation\\central_small_attempt02\\seed37_n4800",
+  "data_manifest_sha256": "ef95c268158b79c11aa52df0068cbdaf2514858f1f1bf532d8a73f0e18669d03",
+  "runner_sha256": "cf98e911a8d680927c8650fd298cedbdc183fd2d9c57c9cbaa3bba8b05350c86",
+  "planned_runs": [
+    {
+      "seed": 37,
+      "train_size": 4800
+    }
+  ],
+  "completed_runs": [
+    {
+      "seed": 37,
+      "train_size": 4800,
+      "data_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+      "preprocessor_sha256": "69a623e336b9b0d6f89dee1808d4e2dfaa9e63754db9e27ae1314176e6aedb2a"
+    }
+  ],
+  "models_trained": true,
+  "results_sha256": "ba3dbcc1e64fa120e12f42afe722a7e24fd684d82568d9f0655cb2143a921d5f",
+  "extended_phase": "small",
+  "seed": 37,
+  "train_size": 4800,
+  "data_npz_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+  "data_item_manifest_sha256": "ff9bbe4f19c2e11554e43a12fb46740537bf972be3fa24c8dda24fdbc187758b",
+  "extended_config_sha256": "26a8e0fc16fec17cdc42191e4e3776381861e599f36de6ae0f019aba1968ff36",
+  "checkpoint_records": {
+    "classical_rbf_svm_pca4": {
+      "path": "seed37_train4800_classical_rbf_svm_pca4.pkl",
+      "checkpoint_file_sha256": "4e318922dcfce2a35d5d3d548da7886ff271359eb63442b5edf6a0e67708d1ae",
+      "model_state_sha256": "1a0b2d701f182374cbeecfd7c7aeadc634965694dc0ea72d2183c0658142b816",
+      "checkpoint_bytes": 478543,
+      "model": "classical_rbf_svm_pca4",
+      "seed": 37,
+      "train_size": 4800,
+      "data_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+      "preprocessor_sha256": "69a623e336b9b0d6f89dee1808d4e2dfaa9e63754db9e27ae1314176e6aedb2a",
+      "selected_params": {
+        "C": 10.0,
+        "gamma": "scale",
+        "validation_macro_f1_fixed_9": 0.2782694071714092,
+        "validation_balanced_accuracy": 0.29372578564067925
+      },
+      "validation_metrics": {
+        "accuracy": 0.595,
+        "balanced_accuracy": 0.29372578564067925,
+        "macro_f1_fixed_9": 0.2782694071714092,
+        "weighted_f1": 0.5340273538404712,
+        "per_class": {
+          "Benign": {
+            "precision": 0.3939393939393939,
+            "recall": 0.65,
+            "f1": 0.49056603773584906,
+            "support": 20
+          },
+          "DDoS": {
+            "precision": 0.7235543018335684,
+            "recall": 0.9395604395604396,
+            "f1": 0.8175298804780876,
+            "support": 546
+          },
+          "DoS": {
+            "precision": 0.1,
+            "recall": 0.010638297872340425,
+            "f1": 0.019230769230769232,
+            "support": 94
+          },
+          "Mirai": {
+            "precision": 0.8,
+            "recall": 0.13333333333333333,
+            "f1": 0.22857142857142856,
+            "support": 60
+          },
+          "Recon": {
+            "precision": 0.28688524590163933,
+            "recall": 0.35,
+            "f1": 0.3153153153153153,
+            "support": 100
+          },
+          "Spoofing": {
+            "precision": 0.3125,
+            "recall": 0.25,
+            "f1": 0.2777777777777778,
+            "support": 40
+          },
+          "Web": {
+            "precision": 0.275,
+            "recall": 0.11,
+            "f1": 0.15714285714285714,
+            "support": 100
+          },
+          "BruteForce": {
+            "precision": 0.04,
+            "recall": 0.05,
+            "f1": 0.044444444444444446,
+            "support": 20
+          },
+          "Malware": {
+            "precision": 0.15789473684210525,
+            "recall": 0.15,
+            "f1": 0.15384615384615385,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            513,
+            5,
+            2,
+            11,
+            3,
+            6,
+            3,
+            1
+          ],
+          [
+            0,
+            83,
+            1,
+            0,
+            1,
+            4,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            50,
+            1,
+            8,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            33,
+            1,
+            0,
+            35,
+            1,
+            7,
+            11,
+            5
+          ],
+          [
+            8,
+            6,
+            0,
+            0,
+            10,
+            10,
+            4,
+            1,
+            1
+          ],
+          [
+            3,
+            16,
+            1,
+            0,
+            45,
+            9,
+            11,
+            6,
+            9
+          ],
+          [
+            0,
+            5,
+            1,
+            0,
+            10,
+            0,
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            9,
+            0,
+            4,
+            1,
+            3
+          ]
+        ]
+      },
+      "test_metrics_sha256": "7b1513e570d939bbaec6d6197a356cff011b114a25a5fa683b13b0fb78b1a3ad",
+      "test_used_for_selection": false
+    },
+    "quantum_nystrom_svc_pca4": {
+      "path": "seed37_train4800_quantum_nystrom_svc_pca4.pkl",
+      "checkpoint_file_sha256": "ec9df2b4aa33a90e1fcae3ab62bcdf2dd907050b0aafa860940c5025fb2848f5",
+      "model_state_sha256": "52693da4fb88854efa04f514a8d14dd6cf2d6c6e684809cff7b253e7fb4295d8",
+      "checkpoint_bytes": 327923,
+      "model": "quantum_nystrom_svc_pca4",
+      "seed": 37,
+      "train_size": 4800,
+      "data_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+      "preprocessor_sha256": "69a623e336b9b0d6f89dee1808d4e2dfaa9e63754db9e27ae1314176e6aedb2a",
+      "selected_params": {
+        "C": 1.0,
+        "validation_macro_f1_fixed_9": 0.23528718901262075,
+        "validation_balanced_accuracy": 0.26922466422466423
+      },
+      "validation_metrics": {
+        "accuracy": 0.585,
+        "balanced_accuracy": 0.26922466422466423,
+        "macro_f1_fixed_9": 0.23528718901262075,
+        "weighted_f1": 0.4851103101257418,
+        "per_class": {
+          "Benign": {
+            "precision": 0.26666666666666666,
+            "recall": 0.6,
+            "f1": 0.36923076923076925,
+            "support": 20
+          },
+          "DDoS": {
+            "precision": 0.6544117647058824,
+            "recall": 0.978021978021978,
+            "f1": 0.7841409691629956,
+            "support": 546
+          },
+          "DoS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 94
+          },
+          "Mirai": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 60
+          },
+          "Recon": {
+            "precision": 0.32727272727272727,
+            "recall": 0.18,
+            "f1": 0.23225806451612904,
+            "support": 100
+          },
+          "Spoofing": {
+            "precision": 0.42857142857142855,
+            "recall": 0.225,
+            "f1": 0.29508196721311475,
+            "support": 40
+          },
+          "Web": {
+            "precision": 0.4,
+            "recall": 0.04,
+            "f1": 0.07272727272727272,
+            "support": 100
+          },
+          "BruteForce": {
+            "precision": 0.06451612903225806,
+            "recall": 0.1,
+            "f1": 0.0784313725490196,
+            "support": 20
+          },
+          "Malware": {
+            "precision": 0.2727272727272727,
+            "recall": 0.3,
+            "f1": 0.2857142857142857,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            534,
+            0,
+            0,
+            2,
+            0,
+            2,
+            6,
+            0
+          ],
+          [
+            0,
+            89,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            56,
+            0,
+            0,
+            18,
+            2,
+            1,
+            9,
+            6
+          ],
+          [
+            11,
+            13,
+            0,
+            0,
+            3,
+            9,
+            2,
+            1,
+            1
+          ],
+          [
+            10,
+            41,
+            0,
+            0,
+            27,
+            4,
+            4,
+            6,
+            8
+          ],
+          [
+            1,
+            15,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            8,
+            0,
+            0,
+            4,
+            0,
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "test_metrics_sha256": "7b3c00f7c39b054fa263f5227ab6079c777fd1df804cfe72d730f409abd1cc69",
+      "test_used_for_selection": false
+    },
+    "lightgbm_pca4": {
+      "path": "seed37_train4800_lightgbm_pca4.pkl",
+      "checkpoint_file_sha256": "4429093dad2038543093861013fe499bfc51ece40b38946b1f604c354575fbb2",
+      "model_state_sha256": "2981528252c976cf90a729775ecc5a7d0070afc8a1d4e6b03b2a928502675a70",
+      "checkpoint_bytes": 2835573,
+      "model": "lightgbm_pca4",
+      "seed": 37,
+      "train_size": 4800,
+      "data_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+      "preprocessor_sha256": "69a623e336b9b0d6f89dee1808d4e2dfaa9e63754db9e27ae1314176e6aedb2a",
+      "selected_params": {
+        "fixed_config": {
+          "n_estimators": 180,
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "class_weight": "balanced"
+        }
+      },
+      "validation_metrics": {
+        "accuracy": 0.681,
+        "balanced_accuracy": 0.4984397163120567,
+        "macro_f1_fixed_9": 0.4286637947725394,
+        "weighted_f1": 0.6866720394024153,
+        "per_class": {
+          "Benign": {
+            "precision": 0.24358974358974358,
+            "recall": 0.95,
+            "f1": 0.3877551020408163,
+            "support": 20
+          },
+          "DDoS": {
+            "precision": 0.9420289855072463,
+            "recall": 0.8333333333333334,
+            "f1": 0.8843537414965986,
+            "support": 546
+          },
+          "DoS": {
+            "precision": 0.4768211920529801,
+            "recall": 0.7659574468085106,
+            "f1": 0.5877551020408164,
+            "support": 94
+          },
+          "Mirai": {
+            "precision": 0.873015873015873,
+            "recall": 0.9166666666666666,
+            "f1": 0.8943089430894309,
+            "support": 60
+          },
+          "Recon": {
+            "precision": 0.4235294117647059,
+            "recall": 0.36,
+            "f1": 0.3891891891891892,
+            "support": 100
+          },
+          "Spoofing": {
+            "precision": 0.3076923076923077,
+            "recall": 0.3,
+            "f1": 0.3037974683544304,
+            "support": 40
+          },
+          "Web": {
+            "precision": 0.3974358974358974,
+            "recall": 0.31,
+            "f1": 0.34831460674157305,
+            "support": 100
+          },
+          "BruteForce": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "Malware": {
+            "precision": 0.08333333333333333,
+            "recall": 0.05,
+            "f1": 0.0625,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            455,
+            62,
+            2,
+            6,
+            3,
+            5,
+            4,
+            1
+          ],
+          [
+            3,
+            14,
+            72,
+            0,
+            3,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            3,
+            55,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            6,
+            6,
+            5,
+            36,
+            4,
+            18,
+            4,
+            3
+          ],
+          [
+            8,
+            1,
+            4,
+            0,
+            6,
+            12,
+            9,
+            0,
+            0
+          ],
+          [
+            16,
+            5,
+            1,
+            1,
+            22,
+            14,
+            31,
+            3,
+            7
+          ],
+          [
+            1,
+            0,
+            3,
+            0,
+            6,
+            4,
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            0,
+            0,
+            6,
+            1,
+            7,
+            0,
+            1
+          ]
+        ]
+      },
+      "test_metrics_sha256": "d183f87ebfbac2a1e2fafda056a559f9fff9acbe6fceccafe00fb12cc64af3a1",
+      "test_used_for_selection": false
+    },
+    "lightgbm_raw46": {
+      "path": "seed37_train4800_lightgbm_raw46.pkl",
+      "checkpoint_file_sha256": "11539b662e629380ddc3a8d8cf49184d5a2f1b86aa1143eb6013416f8f7f584d",
+      "model_state_sha256": "99182f0d4dd530b133aef31cb44a456022ed094b7708090efb731e2c5be5c9d0",
+      "checkpoint_bytes": 2841606,
+      "model": "lightgbm_raw46",
+      "seed": 37,
+      "train_size": 4800,
+      "data_sha256": "e74c887bfae609bc59f53a7f7fba0a225553568db401eecfba9aecd9bd337928",
+      "preprocessor_sha256": "69a623e336b9b0d6f89dee1808d4e2dfaa9e63754db9e27ae1314176e6aedb2a",
+      "selected_params": {
+        "fixed_config": {
+          "n_estimators": 180,
+          "learning_rate": 0.05,
+          "num_leaves": 15,
+          "class_weight": "balanced"
+        }
+      },
+      "validation_metrics": {
+        "accuracy": 0.868,
+        "balanced_accuracy": 0.6651668701668701,
+        "macro_f1_fixed_9": 0.6277082727314072,
+        "weighted_f1": 0.8638887509787562,
+        "per_class": {
+          "Benign": {
+            "precision": 0.3448275862068966,
+            "recall": 1.0,
+            "f1": 0.5128205128205128,
+            "support": 20
+          },
+          "DDoS": {
+            "precision": 0.9927140255009107,
+            "recall": 0.9981684981684982,
+            "f1": 0.9954337899543378,
+            "support": 546
+          },
+          "DoS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 94
+          },
+          "Mirai": {
+            "precision": 0.9516129032258065,
+            "recall": 0.9833333333333333,
+            "f1": 0.9672131147540983,
+            "support": 60
+          },
+          "Recon": {
+            "precision": 0.7096774193548387,
+            "recall": 0.66,
+            "f1": 0.6839378238341969,
+            "support": 100
+          },
+          "Spoofing": {
+            "precision": 0.5897435897435898,
+            "recall": 0.575,
+            "f1": 0.5822784810126582,
+            "support": 40
+          },
+          "Web": {
+            "precision": 0.6404494382022472,
+            "recall": 0.57,
+            "f1": 0.6031746031746031,
+            "support": 100
+          },
+          "BruteForce": {
+            "precision": 0.6,
+            "recall": 0.15,
+            "f1": 0.24,
+            "support": 20
+          },
+          "Malware": {
+            "precision": 0.09090909090909091,
+            "recall": 0.05,
+            "f1": 0.06451612903225806,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            545,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            94,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            59,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            3,
+            0,
+            0,
+            66,
+            2,
+            13,
+            1,
+            5
+          ],
+          [
+            7,
+            0,
+            0,
+            3,
+            2,
+            23,
+            4,
+            0,
+            1
+          ],
+          [
+            18,
+            0,
+            0,
+            0,
+            13,
+            9,
+            57,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            4,
+            3,
+            8,
+            3,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            7,
+            2,
+            7,
+            1,
+            1
+          ]
+        ]
+      },
+      "test_metrics_sha256": "aff41e1d14f793f8cf3bb1f6ba426d44c15792db8666695092b3b5f3dbb7a679",
+      "test_used_for_selection": false
+    }
+  },
+  "test_used_for_model_selection": false,
+  "split_feature_identity_overlap": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "extended_driver_sha256": "6614ba4f8d3d8058cd80fd4439eb595373862e5a1c39138ea7f5d06d66c08bab",
+  "base_model_study_runner_sha256": "a51249783512f9587ca265113131910f5471f64dc410825495db06b727a5e750",
+  "phase": "small",
+  "cell_status": "COMPLETED"
+}

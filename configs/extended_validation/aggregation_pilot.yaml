@@ -1,0 +1,42 @@
+﻿base_config: configs/academic_rare_class.yaml
+seeds: [42, 123, 2026]
+sampling:
+  train: 600
+  validation: 1000
+  test: 5000
+federation:
+  n_clients: 3
+  partition: dirichlet
+  alpha: 1.0
+  landmark_source: synthetic
+  nystrom_rank: 16
+  kernel_subsample: 16
+  optimizer: sgd
+  learning_rate: 0.20
+  local_epochs: 3
+  rounds: 5
+  regularization: 0.20
+  multiclass_strategy: crammer_singer
+  privacy_mode: locality
+  quantum_readout_noise: false
+strategies:
+  - name: fed_sample
+    class_weight_exp: 0.0
+    noise_weight_exp: 0.0
+  - name: fed_class
+    class_weight_exp: 0.5
+    noise_weight_exp: 0.0
+  - name: fed_noise
+    class_weight_exp: 0.0
+    noise_weight_exp: 0.5
+  - name: fed_class_noise_aware
+    class_weight_exp: 0.5
+    noise_weight_exp: 0.5
+selection: validation_macro_f1
+test_usage: final_evaluation_after_validation_selection
+simulation_only: true
+
+
+evaluation_subsample_per_split: 180
+
+evaluation_min_per_class: 20

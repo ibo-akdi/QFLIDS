@@ -1,0 +1,55 @@
+name: continuation_diagnostic
+seeds:
+- 42
+data:
+  train_csv: ''
+  test_csv: ''
+  val_csv: ''
+  n_train_quantum: 180
+  n_test_quantum: 180
+  n_val_quantum: 90
+  n_train_classical: 1000
+  n_test_classical: 500
+  min_samples_per_raw_label: 2
+  task: multiclass
+  n_pca_components: 4
+  angle_range_min: 0.0
+  angle_range_max: 3.14159265358979
+  pca_random_state: 42
+  stratify: true
+  random_seed: 42
+  check_leakage: true
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: false
+  n_shots: 64
+  n_noise_samples: 18
+  n_noise_test_samples: 18
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: true
+  random_state: 42
+federated:
+  n_clients: 3
+  n_rounds: 1
+  client_fraction: 1.0
+  partition_type: iid
+  dirichlet_alpha: 0.5
+  aggregation: fed_class_noise
+  class_weight_exponent: 0.5
+  noise_weight_exponent: 0.5
+  kernel_sharing: support_vectors
+  n_nystrom_landmarks: 8
+  landmark_source: synthetic
+  kernel_subsample: 9
+  checkpoint_every: 0
+  random_client_selection: false
+  random_seed: 42
+privacy:
+  mode: locality
+  dp_epsilon: .inf
+  dp_delta: 1.0e-05
+  dp_clip_norm: 1.0

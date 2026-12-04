@@ -1,0 +1,10 @@
+split,class_id,class_name,count,fraction
+train,0,Benign,14,0.023333333333333334
+train,1,DDoS,438,0.73
+train,2,DoS,104,0.17333333333333334
+train,3,Mirai,34,0.056666666666666664
+train,4,Recon,4,0.006666666666666667
+train,5,Spoofing,6,0.01
+train,6,Web,0,0.0
+train,7,BruteForce,0,0.0
+train,8,Malware,0,0.0

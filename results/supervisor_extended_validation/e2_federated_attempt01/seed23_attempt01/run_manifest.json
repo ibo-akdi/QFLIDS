@@ -1,0 +1,184 @@
+{
+  "experiment_id": "E2_supervisor_five_seed_federated_extension",
+  "status": "COMPLETED",
+  "seed": 23,
+  "protocol": "rare_class_clean_iid_stratified",
+  "arms": [
+    "fed_sample",
+    "fed_class_noise"
+  ],
+  "central_comparison_run": false,
+  "template_config_sha256": "1779f53586265e68059cfd3a8afa5686121363e38952b14ba790b6de4bb6d0d8",
+  "effective_config_sha256": "4505979995e34dab049d3344f03d421274e1baff6ad61d31361ca58550128f54",
+  "data_manifest_sha256": "93ce754f697e52336675179b38de40af9054dcd5fa45cb4a2ca2aa2be17451c7",
+  "data_npz_sha256": "de9dfae3718466c147210134bb3560a1066c612b2bbc5eaaac114a486a7d4ed0",
+  "source_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "dataset_sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "raw_feature_count": 46,
+  "class_names_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "validation": {
+      "Benign": 20,
+      "DDoS": 546,
+      "DoS": 94,
+      "Mirai": 60,
+      "Recon": 100,
+      "Spoofing": 40,
+      "Web": 100,
+      "BruteForce": 20,
+      "Malware": 20
+    },
+    "test": {
+      "Benign": 100,
+      "DDoS": 2825,
+      "DoS": 501,
+      "Mirai": 300,
+      "Recon": 453,
+      "Spoofing": 200,
+      "Web": 433,
+      "BruteForce": 100,
+      "Malware": 88
+    }
+  },
+  "partition_method": "iid_stratified",
+  "partition_seed": 23,
+  "client_partition": [
+    {
+      "client_id": 0,
+      "n_samples": 204,
+      "partition_sha256": "84dd8d2faf09eb10f0547efad50927f7cb8357d3c0c2001ee126f36358c1187b",
+      "class_supports": {
+        "Benign": 4,
+        "DDoS": 119,
+        "DoS": 22,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 4,
+        "Malware": 4
+      }
+    },
+    {
+      "client_id": 1,
+      "n_samples": 200,
+      "partition_sha256": "fcecfad6a0ad97dedea4d26b5a8a1e95d0afc6f95b057e34ccc1566444e127fb",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 119,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    },
+    {
+      "client_id": 2,
+      "n_samples": 196,
+      "partition_sha256": "fa943603a3c9c85ea6dd8f47e10c1b6fca72f574939dce616b7819bbc950452e",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 118,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 16,
+        "Spoofing": 6,
+        "Web": 16,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    }
+  ],
+  "preprocessing": "RobustScaler -> PCA(4, random_state=42) -> MinMaxScaler([0, pi]); fit train only",
+  "optimizer": "SGD",
+  "learning_rate": 0.2,
+  "regularization": 0.2,
+  "local_epochs": 3,
+  "rounds": 5,
+  "C": 5.0,
+  "class_weight": "balanced",
+  "nystrom_rank": 16,
+  "kernel_subsample": 64,
+  "landmarks": "synthetic",
+  "aggregation_definitions": {
+    "fed_sample": "normalized client sample-count weights",
+    "fed_class_noise": "sample count x class coverage^0.5 x structural kernel quality^0.5, normalized"
+  },
+  "checkpoint_selection": {
+    "primary": "validation fixed-9 Macro-F1",
+    "secondary": "validation Balanced Accuracy",
+    "tie": "earlier round",
+    "test_used": false
+  },
+  "legacy_cache_used": false,
+  "started_utc": "2026-11-07T06:44:51Z",
+  "finished_utc": "2026-11-07T06:45:59Z",
+  "runtime_sec": 68.55910479999147,
+  "preprocessor_sha256": "ec783f0cdda1cca3a161005831ee3ad173711b19c31b37e42200ac0f2080f113",
+  "shared_provenance": {
+    "partition_hashes": [
+      "84dd8d2faf09eb10f0547efad50927f7cb8357d3c0c2001ee126f36358c1187b",
+      "fcecfad6a0ad97dedea4d26b5a8a1e95d0afc6f95b057e34ccc1566444e127fb",
+      "fa943603a3c9c85ea6dd8f47e10c1b6fca72f574939dce616b7819bbc950452e"
+    ],
+    "landmark_sha256": "b21c67bb60f3a0f7d11308c0850315d72cae1210bb9b91c21f2233275384fa1d",
+    "nystrom_transform_sha256": "15f38526979ece7c356421194aa64f2eae1fc044050f6489cc5817719cc74ad2",
+    "initial_state_hash": "4ecd6084c53b"
+  },
+  "selected_rounds": {
+    "fed_sample": 5,
+    "fed_class_noise": 5
+  },
+  "selected_checkpoints": {
+    "fed_sample": {
+      "path": "fed_sample/selected_validation_checkpoint.pkl",
+      "sha256": "545e5c97944e9c819fb0b1dc81c2c6d305053dc739161f749c8dd114a3373ee6",
+      "state_hash": "200854644861",
+      "matches_test": true
+    },
+    "fed_class_noise": {
+      "path": "fed_class_noise/selected_validation_checkpoint.pkl",
+      "sha256": "57fa082092d8720d01035367e0e199cd805e0b7b2889ae999e13b68b7b147d8c",
+      "state_hash": "01beb13e659d",
+      "matches_test": true
+    }
+  },
+  "results_sha256": "0dd3f4ee7510e718bb07cce8966f20ecc2f0a509424b643c3fda3c80fbffc1b0"
+}

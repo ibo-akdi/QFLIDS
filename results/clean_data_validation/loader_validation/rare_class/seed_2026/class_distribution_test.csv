@@ -1,0 +1,10 @@
+split,class_id,class_name,count,fraction
+test,0,Benign,100,0.02
+test,1,DDoS,2825,0.565
+test,2,DoS,501,0.1002
+test,3,Mirai,300,0.06
+test,4,Recon,453,0.0906
+test,5,Spoofing,200,0.04
+test,6,Web,433,0.0866
+test,7,BruteForce,100,0.02
+test,8,Malware,88,0.0176

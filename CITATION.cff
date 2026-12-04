@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or the released results, please cite it as below."
+title: "QFLIDS: Experimental evaluation of fixed quantum fidelity kernels with Nyström features and federated learning for multi-class IoT intrusion detection on CICIoT2023"
+type: software
+authors:
+  - family-names: Akdi
+    given-names: İbrahim
+    affiliation: "Kırşehir Ahi Evran University, Graduate School of Natural and Applied Sciences"
+  - family-names: Yalçınkaya
+    given-names: Mehmet Ali
+    affiliation: "Kırşehir Ahi Evran University, Department of Computer Engineering"
+    orcid: "https://orcid.org/0000-0002-7320-5643"
+  - family-names: Işık
+    given-names: Murat
+    affiliation: "Kırşehir Ahi Evran University, Department of Computer Engineering"
+    orcid: "https://orcid.org/0000-0002-0907-7253"
+repository-code: "https://github.com/ibo-akdi/QFLIDS"
+license: MIT
+date-released: "2026-12-01"
+keywords:
+  - CICIoT2023
+  - federated learning
+  - quantum kernel
+  - Nyström approximation
+  - intrusion detection
+references:
+  - type: article
+    title: "CICIoT2023: A Real-Time Dataset and Benchmark for Large-Scale Attacks in IoT Environment"
+    authors:
+      - family-names: Neto
+        given-names: Euclides Carlos Pinto
+      - family-names: Dadkhah
+        given-names: Sajjad
+      - family-names: Ferreira
+        given-names: Raphael
+      - family-names: Zohourian
+        given-names: Alireza
+      - family-names: Lu
+        given-names: Rongxing
+      - family-names: Ghorbani
+        given-names: Ali A.
+    journal: Sensors
+    volume: 23
+    issue: 13
+    start: 5941
+    year: 2023
+    doi: 10.3390/s23135941

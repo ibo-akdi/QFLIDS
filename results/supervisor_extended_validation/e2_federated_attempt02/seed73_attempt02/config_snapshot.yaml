@@ -1,0 +1,82 @@
+name: e2_clean_rare_seed123_reference_v2
+seeds:
+- 73
+data:
+  train_csv: ''
+  val_csv: ''
+  test_csv: ''
+  n_train_quantum: 600
+  n_val_quantum: 1000
+  n_test_quantum: 5000
+  n_train_classical: 600
+  n_test_classical: 5000
+  min_train_samples_per_raw_label: 10
+  min_val_samples_per_raw_label: 20
+  min_test_samples_per_raw_label: 100
+  task: multiclass
+  n_pca_components: 4
+  angle_range_min: 0.0
+  angle_range_max: 3.14159265358979
+  pca_random_state: 42
+  stratify: true
+  random_seed: 73
+  check_leakage: true
+  clean_protocol: rare_class
+  clean_data_dir: results/clean_data_validation
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: false
+  n_shots: 64
+  n_noise_samples: 18
+  n_noise_test_samples: 18
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: false
+  random_state: 73
+federated:
+  n_clients: 3
+  n_rounds: 5
+  client_fraction: 1.0
+  partition_type: iid
+  dirichlet_alpha: 0.5
+  aggregation: fed_sample
+  optimizer: sgd
+  local_epochs: 3
+  learning_rate: 0.2
+  regularization: 0.2
+  multiclass_strategy: crammer_singer
+  class_weight_exponent: 0.5
+  noise_weight_exponent: 0.5
+  kernel_sharing: nystrom
+  n_nystrom_landmarks: 16
+  landmark_source: synthetic
+  kernel_subsample: 64
+  checkpoint_every: 1
+  random_client_selection: false
+  random_seed: 73
+  proximal_mu: 0.0
+privacy:
+  mode: locality
+  dp_epsilon: .inf
+  dp_delta: 1.0e-05
+  dp_clip_norm: 1.0
+  dp_randomness_mode: null
+e2_reference:
+  protocol: rare_class_clean
+  partition_method: iid_stratified
+  client_participation_per_round:
+  - 0
+  - 1
+  - 2
+  aggregation_methods:
+  - fed_sample
+  - fed_class_noise
+  checkpoint_selection:
+    primary: validation_macro_f1_fixed_9
+    secondary: validation_balanced_accuracy
+    tertiary: fewer_rounds
+  central_control: nystrom_rank16_precomputed_kernel_svc
+  use_legacy_sampling_or_cache: false

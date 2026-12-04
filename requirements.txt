@@ -1,0 +1,32 @@
+# ============================================================
+# QFL-IDS: Federated Quantum Kernel SVM — Bağımlılıklar
+# ============================================================
+# Kurulum: pip install -r requirements.txt
+# Python >= 3.9 önerilir
+
+# Kuantum Makine Öğrenmesi
+pennylane>=0.39.0          # Quantum kernel, noise channels
+pennylane-lightning>=0.39.0  # Hızlı CPU simülatörü (opsiyonel)
+
+# Klasik ML
+scikit-learn>=1.4.0
+xgboost>=2.0.0             # Baseline karşılaştırma
+lightgbm>=4.3.0            # Baseline karşılaştırma
+
+# Veri İşleme
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.11.0
+
+# Görselleştirme
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Yardımcı
+tqdm>=4.66.0
+pyyaml>=6.0.1              # Config dosyaları için
+psutil>=5.9.0              # Memory ölçümü için
+
+# Test
+pytest>=8.0.0
+pytest-timeout>=2.3.0

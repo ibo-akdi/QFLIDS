@@ -1,0 +1,96 @@
+{
+  "checked_artifacts": 18,
+  "clean_runs": [
+    {
+      "protocol": "natural_prior",
+      "seed": 42,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "natural_prior",
+      "seed": 123,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "natural_prior",
+      "seed": 2026,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "rare_class",
+      "seed": 42,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "rare_class",
+      "seed": 123,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "rare_class",
+      "seed": 2026,
+      "sizes": {
+        "train": 600,
+        "validation": 1000,
+        "test": 5000
+      },
+      "overlaps": {
+        "train-validation": 0,
+        "train-test": 0,
+        "validation-test": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "models_trained": false
+}

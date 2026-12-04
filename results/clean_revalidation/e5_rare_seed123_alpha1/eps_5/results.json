@@ -1,0 +1,322 @@
+{
+  "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed123_eps_5",
+  "seed": 123,
+  "condition": "eps_5",
+  "class_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "test_metrics": {
+    "accuracy": 0.0456,
+    "balanced_accuracy": 0.12001891682457819,
+    "macro_f1_fixed_9": 0.0449223148899153,
+    "weighted_f1": 0.017813971403787987,
+    "per_class": {
+      "Benign": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 100
+      },
+      "DDoS": {
+        "precision": 0.5,
+        "recall": 0.0021238938053097347,
+        "f1": 0.004229820232640113,
+        "support": 2825
+      },
+      "DoS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 501
+      },
+      "Mirai": {
+        "precision": 0.007751937984496124,
+        "recall": 0.0033333333333333335,
+        "f1": 0.004662004662004662,
+        "support": 300
+      },
+      "Recon": {
+        "precision": 0.02564102564102564,
+        "recall": 0.2097130242825607,
+        "f1": 0.04569504569504569,
+        "support": 453
+      },
+      "Spoofing": {
+        "precision": 0.13435374149659865,
+        "recall": 0.395,
+        "f1": 0.20050761421319802,
+        "support": 200
+      },
+      "Web": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 433
+      },
+      "BruteForce": {
+        "precision": 0.08867924528301886,
+        "recall": 0.47,
+        "f1": 0.1492063492063492,
+        "support": 100
+      },
+      "Malware": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 88
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        1,
+        12,
+        18,
+        3,
+        38,
+        0,
+        28,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        5,
+        2793,
+        10,
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        500,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        296,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        37,
+        95,
+        166,
+        0,
+        151,
+        2
+      ],
+      [
+        0,
+        2,
+        9,
+        36,
+        10,
+        79,
+        0,
+        62,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        18,
+        7,
+        208,
+        0,
+        190,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        47,
+        0,
+        47,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        8,
+        1,
+        37,
+        0,
+        41,
+        0
+      ]
+    ],
+    "n_test": 5000
+  },
+  "validation_selected": {
+    "round": 2,
+    "macro_f1_fixed_9": 0.04023733324637112,
+    "balanced_accuracy": 0.11575905575905576,
+    "selected_model_state_hash_12": "fbdb0b08ba62"
+  },
+  "round_metrics": [
+    {
+      "round": 1,
+      "validation_macro_f1_fixed_9": 0.002325581395348837,
+      "validation_balanced_accuracy": 0.05,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7038,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 19401,
+      "round_runtime_sec": 6.799386800004868
+    },
+    {
+      "round": 2,
+      "validation_macro_f1_fixed_9": 0.04023733324637112,
+      "validation_balanced_accuracy": 0.11575905575905576,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7038,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 38802,
+      "round_runtime_sec": 0.024359400005778298
+    },
+    {
+      "round": 3,
+      "validation_macro_f1_fixed_9": 0.01145436507936508,
+      "validation_balanced_accuracy": 0.04761090761090761,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7038,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 58203,
+      "round_runtime_sec": 0.02564509998774156
+    },
+    {
+      "round": 4,
+      "validation_macro_f1_fixed_9": 0.012590494176896443,
+      "validation_balanced_accuracy": 0.1111111111111111,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7038,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 77604,
+      "round_runtime_sec": 0.02381980000063777
+    },
+    {
+      "round": 5,
+      "validation_macro_f1_fixed_9": 0.012578616352201257,
+      "validation_balanced_accuracy": 0.1111111111111111,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7038,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 97005,
+      "round_runtime_sec": 0.024411699996562675
+    }
+  ],
+  "privacy_dispatch": {
+    "dispatch": "dp",
+    "clipping": true,
+    "gaussian_noise": true,
+    "target_epsilon": 5.0,
+    "target_delta": 1e-05,
+    "rounds": 5,
+    "per_round_epsilon": 1.0,
+    "per_round_delta": 2.0000000000000003e-06,
+    "composition": "basic",
+    "mechanism": "analytic_gaussian",
+    "privacy_unit": "fixed_client_model_update_transcript",
+    "adjacency": "replacement_of_one_fixed_client_training_dataset",
+    "clip_norm": 1.0,
+    "sensitivity_upper_bound": 2.0,
+    "sigma": 8.161186431179509,
+    "rng_mode": "secure_os_backed_SystemRandom",
+    "sampling_amplification": false,
+    "formal_end_to_end_dp_guarantee": false
+  },
+  "communication": {
+    "upload_bytes": 37746,
+    "download_bytes": 61815,
+    "total_bytes": 99561,
+    "measurement": "serialized in-process message accounting; not a physical network measurement"
+  },
+  "runtime": {
+    "training_rounds_sec_sum": 6.897622799995588,
+    "end_to_end_sec": 28.00178450002568
+  },
+  "checkpoint": {
+    "path": "selected_validation_checkpoint_round_02.pkl",
+    "file_sha256": "029acf40a5653a726ac5d11c4718785550e93f9499ab670485a06102b72e0dcf",
+    "selected_model_state_hash_12": "fbdb0b08ba62",
+    "final_test_model_state_hash_12": "fbdb0b08ba62",
+    "selected_state_matches_final_test_state": true,
+    "public_distribution_warning": "Checkpoint/model and validation-selected metadata are not covered by end-to-end DP accounting."
+  },
+  "provenance": {
+    "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed123_eps_5",
+    "seed": 123,
+    "condition": "eps_5",
+    "config_sha256": "e222620276406a5dd8984b45c8e382d7828b19deb33a2d5cb7a32e71ee175e7f",
+    "clean_manifest_sha256": "ea163e7353ba13abc5d1ee486baa19b445c9ea580660474c9cc2013e954dc29d",
+    "e1_manifest_sha256": "989e46f6f8aba6a7baf73f5829cb7d95f1347f2049eb70e91f926f1a5e2c71d9",
+    "e1_preprocessor_sha256": "fe9b5ee655c075f4c60dc7c6e3bbceabee59f27de1d7364694483cbeaf14b6d6",
+    "dataset_fingerprint_sha256": "2c9bb2e7c9f05fcc40386062150070a1e7b8bbfb7d74c81390b949e2e6bd42c1",
+    "partition_fingerprint_sha256": "870f115855f775945af8dc5d6667e40d6401523ae7b6e01b8518a4cf15dda53d",
+    "landmark_sha256": "af6f27f920b5e9a3d836e866bf49d49b3fb46e63412f12ee022bf6b5173b69bf",
+    "nystrom_transform_sha256": "8b520a3dddd56d219d45d884ddf5684fb30e74e496ba25ce88145da2c21c7ac6",
+    "initial_model_state_hash": "8e748f893afa",
+    "e3_alpha1_reference_sha256": "83f4d8df3bb9dba4c5c479d2d5e99b050b8e3de09d6ad25572214ebe7035544d",
+    "effective_nystrom_rank": 16,
+    "aggregation": "uniform",
+    "clients_per_round": 3
+  },
+  "client_private_diagnostics_persisted": false,
+  "test_used_for_checkpoint_selection": false,
+  "legacy_cache_used": false
+}

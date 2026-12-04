@@ -1,0 +1,425 @@
+09:59:56 [0m[   INFO   ][0m [Preprocessor] Fitting on (600, 46) training data...
+09:59:56 [33m[ WARNING  ][0m   Removing 8 constant columns: [np.int64(6), np.int64(12), np.int64(13), np.int64(21), np.int64(22), np.int64(23), np.int64(25), np.int64(28)]...
+09:59:56 [0m[   INFO   ][0m   PCA: 38 -> 4 dims, explained variance = 0.9988 (99.9%)
+09:59:56 [0m[   INFO   ][0m     PC1: 0.9776 (97.8%)
+09:59:56 [0m[   INFO   ][0m     PC2: 0.0144 (1.4%)
+09:59:56 [0m[   INFO   ][0m     PC3: 0.0054 (0.5%)
+09:59:56 [0m[   INFO   ][0m     PC4: 0.0015 (0.1%)
+09:59:56 [0m[   INFO   ][0m   Preprocessor fitted. Final dim: 4
+09:59:57 [94m[FEDERATION][0m [Server] Initializing shared quantum-kernel feature map...
+09:59:57 [94m[FEDERATION][0m   Shared synthetic landmarks: 16; Nyström rank: 16; classes: 9
+09:59:57 [93m[ PRIVACY  ][0m   Shared landmark source=synthetic; private training rows withheld: 0
+09:59:57 [94m[FEDERATION][0m   Client 0 init: N=204, sub=64, noise=False, priv=locality
+09:59:57 [94m[FEDERATION][0m   Client 1 init: N=200, sub=64, noise=False, priv=locality
+09:59:57 [94m[FEDERATION][0m   Client 2 init: N=196, sub=64, noise=False, priv=locality
+09:59:57 [94m[FEDERATION][0m ----------------------------------------------------------------------
+09:59:57 [94m[FEDERATION][0m [ROUND 01/05]  Selected clients: [0, 1, 2]
+09:59:57 [94m[FEDERATION][0m   Global state hash BEFORE: 545ee2fa75b9
+09:59:57 [94m[FEDERATION][0m ----------------------------------------------------------------------
+09:59:57 [94m[FEDERATION][0m 
+  [Client 0] Round 1 starting...
+09:59:57 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+09:59:57 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+09:59:57 [94m[FEDERATION][0m     [Client 0] local_F1=0.0067, kq=0.4504, upload=1.52KB, time=0.5s
+09:59:57 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+09:59:57 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+09:59:57 [94m[FEDERATION][0m 
+  [Client 1] Round 1 starting...
+09:59:57 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+09:59:57 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+09:59:58 [94m[FEDERATION][0m     [Client 1] local_F1=0.0034, kq=0.4641, upload=1.52KB, time=0.6s
+09:59:58 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+09:59:58 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+09:59:58 [94m[FEDERATION][0m 
+  [Client 2] Round 1 starting...
+09:59:58 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+09:59:58 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+09:59:58 [94m[FEDERATION][0m     [Client 2] local_F1=0.0067, kq=0.4499, upload=1.52KB, time=0.5s
+09:59:58 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+09:59:58 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+09:59:58 [94m[FEDERATION][0m 
+[Server] Round 1: aggregating 3 updates
+09:59:58 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3400
+09:59:58 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=1.0000, kernel_quality=0.4600, quality_component=1.0000, final_aggregation_weight=0.3333
+09:59:58 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3267
+09:59:58 [92m[  METRIC  ][0m   Round 1: model update complete, ||?(W,b)||=0.57907, state_changed=True
+10:00:01 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 3.468145
+10:00:01 [94m[FEDERATION][0m   Global state hash AFTER:  df7b9c437b75
+10:00:01 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1266
+10:00:01 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2292
+10:00:01 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2116
+10:00:01 [94m[FEDERATION][0m   Cumulative communication:   19.35 KB
+10:00:01 [94m[FEDERATION][0m   Round runtime:              4.8s
+10:00:01 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:01 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample\checkpoint_round_01.pkl
+10:00:01 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:01 [94m[FEDERATION][0m [ROUND 02/05]  Selected clients: [0, 1, 2]
+10:00:01 [94m[FEDERATION][0m   Global state hash BEFORE: df7b9c437b75
+10:00:01 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:01 [94m[FEDERATION][0m 
+  [Client 0] Round 2 starting...
+10:00:01 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:01 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:01 [94m[FEDERATION][0m     [Client 0] local_F1=0.2292, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:01 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:01 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:01 [94m[FEDERATION][0m 
+  [Client 1] Round 2 starting...
+10:00:01 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:01 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 1] local_F1=0.2146, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 2] Round 2 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 2] local_F1=0.2116, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+[Server] Round 2: aggregating 3 updates
+10:00:02 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3400
+10:00:02 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=1.0000, kernel_quality=0.4600, quality_component=1.0000, final_aggregation_weight=0.3333
+10:00:02 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3267
+10:00:02 [92m[  METRIC  ][0m   Round 2: model update complete, ||?(W,b)||=0.42801, state_changed=True
+10:00:02 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 3.137813
+10:00:02 [94m[FEDERATION][0m   Global state hash AFTER:  fae2441e3857
+10:00:02 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1369
+10:00:02 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2424
+10:00:02 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2099
+10:00:02 [94m[FEDERATION][0m   Cumulative communication:   38.71 KB
+10:00:02 [94m[FEDERATION][0m   Round runtime:              0.1s
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample\checkpoint_round_02.pkl
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m [ROUND 03/05]  Selected clients: [0, 1, 2]
+10:00:02 [94m[FEDERATION][0m   Global state hash BEFORE: fae2441e3857
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m 
+  [Client 0] Round 3 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 0] local_F1=0.2424, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 1] Round 3 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 2] Round 3 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 2] local_F1=0.2099, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+[Server] Round 3: aggregating 3 updates
+10:00:02 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3400
+10:00:02 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=1.0000, kernel_quality=0.4600, quality_component=1.0000, final_aggregation_weight=0.3333
+10:00:02 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3267
+10:00:02 [92m[  METRIC  ][0m   Round 3: model update complete, ||?(W,b)||=0.32263, state_changed=True
+10:00:02 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.922242
+10:00:02 [94m[FEDERATION][0m   Global state hash AFTER:  3be168ba6cdd
+10:00:02 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1388
+10:00:02 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2572
+10:00:02 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2099
+10:00:02 [94m[FEDERATION][0m   Cumulative communication:   58.06 KB
+10:00:02 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample\checkpoint_round_03.pkl
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m [ROUND 04/05]  Selected clients: [0, 1, 2]
+10:00:02 [94m[FEDERATION][0m   Global state hash BEFORE: 3be168ba6cdd
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m 
+  [Client 0] Round 4 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 0] local_F1=0.2572, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 1] Round 4 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 2] Round 4 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 2] local_F1=0.2099, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+[Server] Round 4: aggregating 3 updates
+10:00:02 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3400
+10:00:02 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=1.0000, kernel_quality=0.4600, quality_component=1.0000, final_aggregation_weight=0.3333
+10:00:02 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3267
+10:00:02 [92m[  METRIC  ][0m   Round 4: model update complete, ||?(W,b)||=0.24412, state_changed=True
+10:00:02 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.778556
+10:00:02 [94m[FEDERATION][0m   Global state hash AFTER:  8d5f0d6305f6
+10:00:02 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1435
+10:00:02 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2560
+10:00:02 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2421
+10:00:02 [94m[FEDERATION][0m   Cumulative communication:   77.41 KB
+10:00:02 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample\checkpoint_round_04.pkl
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m [ROUND 05/05]  Selected clients: [0, 1, 2]
+10:00:02 [94m[FEDERATION][0m   Global state hash BEFORE: 8d5f0d6305f6
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [94m[FEDERATION][0m 
+  [Client 0] Round 5 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 0] local_F1=0.2512, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 1] Round 5 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+  [Client 2] Round 5 starting...
+10:00:02 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:02 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:02 [94m[FEDERATION][0m     [Client 2] local_F1=0.2560, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:02 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:02 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:02 [94m[FEDERATION][0m 
+[Server] Round 5: aggregating 3 updates
+10:00:02 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3400
+10:00:02 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=1.0000, kernel_quality=0.4600, quality_component=1.0000, final_aggregation_weight=0.3333
+10:00:02 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=1.0000, kernel_quality=0.4500, quality_component=1.0000, final_aggregation_weight=0.3267
+10:00:02 [92m[  METRIC  ][0m   Round 5: model update complete, ||?(W,b)||=0.18554, state_changed=True
+10:00:02 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.680977
+10:00:02 [94m[FEDERATION][0m   Global state hash AFTER:  4c3452fbd5f4
+10:00:02 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1510
+10:00:02 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2686
+10:00:02 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2484
+10:00:02 [94m[FEDERATION][0m   Cumulative communication:   96.77 KB
+10:00:02 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:02 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:02 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample\checkpoint_round_05.pkl
+10:00:21 [92m[  METRIC  ][0m   Fed-QKSVM-Nystrom: accuracy=0.1304, balanced_accuracy=0.2563, macro_F1=0.1399; AUC unavailable from aggregate counts
+10:00:21 [0m[   INFO   ][0m   Round metrics saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_sample/round_metrics.csv
+10:00:21 [94m[FEDERATION][0m [Server] Initializing shared quantum-kernel feature map...
+10:00:21 [94m[FEDERATION][0m   Shared synthetic landmarks: 16; Nyström rank: 16; classes: 9
+10:00:21 [93m[ PRIVACY  ][0m   Shared landmark source=synthetic; private training rows withheld: 0
+10:00:21 [94m[FEDERATION][0m   Client 0 init: N=204, sub=64, noise=False, priv=locality
+10:00:21 [94m[FEDERATION][0m   Client 1 init: N=200, sub=64, noise=False, priv=locality
+10:00:21 [94m[FEDERATION][0m   Client 2 init: N=196, sub=64, noise=False, priv=locality
+10:00:21 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:21 [94m[FEDERATION][0m [ROUND 01/05]  Selected clients: [0, 1, 2]
+10:00:21 [94m[FEDERATION][0m   Global state hash BEFORE: 545ee2fa75b9
+10:00:21 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:21 [94m[FEDERATION][0m 
+  [Client 0] Round 1 starting...
+10:00:21 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+10:00:21 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:21 [94m[FEDERATION][0m     [Client 0] local_F1=0.0067, kq=0.4504, upload=1.52KB, time=0.5s
+10:00:21 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:21 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:21 [94m[FEDERATION][0m 
+  [Client 1] Round 1 starting...
+10:00:21 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+10:00:22 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:22 [94m[FEDERATION][0m     [Client 1] local_F1=0.0034, kq=0.4641, upload=1.52KB, time=0.6s
+10:00:22 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:22 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:22 [94m[FEDERATION][0m 
+  [Client 2] Round 1 starting...
+10:00:22 [95m[ QUANTUM  ][0m     Computing local kernel (64×64)...
+10:00:22 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:23 [94m[FEDERATION][0m     [Client 2] local_F1=0.0067, kq=0.4499, upload=1.52KB, time=0.6s
+10:00:23 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:23 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:23 [94m[FEDERATION][0m 
+[Server] Round 1: aggregating 3 updates
+10:00:23 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3388
+10:00:23 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=0.8165, kernel_quality=0.4600, quality_component=0.6782, final_aggregation_weight=0.3358
+10:00:23 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3255
+10:00:23 [92m[  METRIC  ][0m   Round 1: model update complete, ||?(W,b)||=0.57910, state_changed=True
+10:00:26 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 3.468115
+10:00:26 [94m[FEDERATION][0m   Global state hash AFTER:  13fc4d1af72f
+10:00:26 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1305
+10:00:26 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2292
+10:00:26 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2116
+10:00:26 [94m[FEDERATION][0m   Cumulative communication:   19.35 KB
+10:00:26 [94m[FEDERATION][0m   Round runtime:              5.4s
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise\checkpoint_round_01.pkl
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m [ROUND 02/05]  Selected clients: [0, 1, 2]
+10:00:26 [94m[FEDERATION][0m   Global state hash BEFORE: 13fc4d1af72f
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m 
+  [Client 0] Round 2 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 0] local_F1=0.2292, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 1] Round 2 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 1] local_F1=0.2146, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 2] Round 2 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 2] local_F1=0.2116, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+[Server] Round 2: aggregating 3 updates
+10:00:26 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3388
+10:00:26 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=0.8165, kernel_quality=0.4600, quality_component=0.6782, final_aggregation_weight=0.3358
+10:00:26 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3255
+10:00:26 [92m[  METRIC  ][0m   Round 2: model update complete, ||?(W,b)||=0.42804, state_changed=True
+10:00:26 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 3.137768
+10:00:26 [94m[FEDERATION][0m   Global state hash AFTER:  b6b44444d6f0
+10:00:26 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1369
+10:00:26 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2424
+10:00:26 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2099
+10:00:26 [94m[FEDERATION][0m   Cumulative communication:   38.71 KB
+10:00:26 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise\checkpoint_round_02.pkl
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m [ROUND 03/05]  Selected clients: [0, 1, 2]
+10:00:26 [94m[FEDERATION][0m   Global state hash BEFORE: b6b44444d6f0
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m 
+  [Client 0] Round 3 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 0] local_F1=0.2424, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 1] Round 3 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 2] Round 3 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 2] local_F1=0.2099, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+[Server] Round 3: aggregating 3 updates
+10:00:26 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3388
+10:00:26 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=0.8165, kernel_quality=0.4600, quality_component=0.6782, final_aggregation_weight=0.3358
+10:00:26 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3255
+10:00:26 [92m[  METRIC  ][0m   Round 3: model update complete, ||?(W,b)||=0.32266, state_changed=True
+10:00:26 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.922187
+10:00:26 [94m[FEDERATION][0m   Global state hash AFTER:  3b494ad49747
+10:00:26 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1376
+10:00:26 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2572
+10:00:26 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2165
+10:00:26 [94m[FEDERATION][0m   Cumulative communication:   58.06 KB
+10:00:26 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise\checkpoint_round_03.pkl
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m [ROUND 04/05]  Selected clients: [0, 1, 2]
+10:00:26 [94m[FEDERATION][0m   Global state hash BEFORE: 3b494ad49747
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m 
+  [Client 0] Round 4 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 0] local_F1=0.2572, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 1] Round 4 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 2] Round 4 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 2] local_F1=0.2165, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+[Server] Round 4: aggregating 3 updates
+10:00:26 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3388
+10:00:26 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=0.8165, kernel_quality=0.4600, quality_component=0.6782, final_aggregation_weight=0.3358
+10:00:26 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3255
+10:00:26 [92m[  METRIC  ][0m   Round 4: model update complete, ||?(W,b)||=0.24414, state_changed=True
+10:00:26 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.778494
+10:00:26 [94m[FEDERATION][0m   Global state hash AFTER:  9c896f98ac10
+10:00:26 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1435
+10:00:26 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2560
+10:00:26 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2421
+10:00:26 [94m[FEDERATION][0m   Cumulative communication:   77.41 KB
+10:00:26 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise\checkpoint_round_04.pkl
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m [ROUND 05/05]  Selected clients: [0, 1, 2]
+10:00:26 [94m[FEDERATION][0m   Global state hash BEFORE: 9c896f98ac10
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [94m[FEDERATION][0m 
+  [Client 0] Round 5 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 0] local_F1=0.2512, kq=0.4504, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 0: samples=204, dist=[DDoS:119, DoS:22, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 1] Round 5 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 1] local_F1=0.2421, kq=0.4641, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 1: samples=200, dist=[DDoS:119, DoS:21, Mirai:10, Recon:17, Spoofing:7, Web:17]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4600, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+  [Client 2] Round 5 starting...
+10:00:26 [95m[ QUANTUM  ][0m     Computing kernel map (64×16)...
+10:00:26 [95m[ QUANTUM  ][0m     Reusing cached local Nyström features
+10:00:26 [94m[FEDERATION][0m     [Client 2] local_F1=0.2560, kq=0.4499, upload=1.52KB, time=0.0s
+10:00:26 [94m[FEDERATION][0m   Client 2: samples=196, dist=[DDoS:118, DoS:21, Mirai:10, Recon:16, Spoofing:6, Web:16]
+10:00:26 [92m[  METRIC  ][0m     -> local Macro-F1=0.0000, kernel_quality=0.4500, upload=1.52KB
+10:00:26 [94m[FEDERATION][0m 
+[Server] Round 5: aggregating 3 updates
+10:00:26 [94m[FEDERATION][0m     Client 0: sample_weight=0.3400, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3388
+10:00:26 [94m[FEDERATION][0m     Client 1: sample_weight=0.3333, class_weight=0.8165, kernel_quality=0.4600, quality_component=0.6782, final_aggregation_weight=0.3358
+10:00:26 [94m[FEDERATION][0m     Client 2: sample_weight=0.3267, class_weight=0.8165, kernel_quality=0.4500, quality_component=0.6708, final_aggregation_weight=0.3255
+10:00:26 [92m[  METRIC  ][0m   Round 5: model update complete, ||?(W,b)||=0.18556, state_changed=True
+10:00:26 [92m[  METRIC  ][0m   Global validation client-balanced squared-hinge loss: 2.680910
+10:00:26 [94m[FEDERATION][0m   Global state hash AFTER:  e926ca96f161
+10:00:26 [92m[  METRIC  ][0m   Global validation Macro-F1: 0.1510
+10:00:26 [92m[  METRIC  ][0m   Best-client  Macro-F1:      0.2686
+10:00:26 [92m[  METRIC  ][0m   Worst-client Macro-F1:      0.2484
+10:00:26 [94m[FEDERATION][0m   Cumulative communication:   96.77 KB
+10:00:26 [94m[FEDERATION][0m   Round runtime:              0.0s
+10:00:26 [94m[FEDERATION][0m ----------------------------------------------------------------------
+10:00:26 [0m[   INFO   ][0m   Checkpoint saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise\checkpoint_round_05.pkl
+10:00:46 [92m[  METRIC  ][0m   Fed-QKSVM-Nystrom: accuracy=0.1304, balanced_accuracy=0.2563, macro_F1=0.1399; AUC unavailable from aggregate counts
+10:00:46 [0m[   INFO   ][0m   Round metrics saved: C:\Users\acer\OneDrive\Masaüstü\Proje\QFL_IDS\results\supervisor_extended_validation\e2_federated_attempt02\seed59_attempt02\fed_class_noise/round_metrics.csv
+{"status": "COMPLETED", "seed": 59, "output": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\supervisor_extended_validation\\e2_federated_attempt02\\seed59_attempt02", "selected_rounds": {"fed_sample": 5, "fed_class_noise": 5}}

@@ -1,0 +1,167 @@
+{
+  "experiment_id": "fedqksvm_20261029T123446Z",
+  "timestamp_utc": "2026-10-29T12:34:46.064301+00:00",
+  "git_commit": null,
+  "dataset_fingerprint_sha256": "2c9bb2e7c9f05fcc40386062150070a1e7b8bbfb7d74c81390b949e2e6bd42c1",
+  "implementation_sha256": "bf88ada0db207a979ea0a24cec5dc4773593aeba95f503cebf5d24a2c4adcd9c",
+  "calibration_rows_withheld": 0,
+  "landmark_source": "synthetic",
+  "landmark_seed": 123,
+  "landmark_sha256": "af6f27f920b5e9a3d836e866bf49d49b3fb46e63412f12ee022bf6b5173b69bf",
+  "nystrom_transform_sha256": "8b520a3dddd56d219d45d884ddf5684fb30e74e496ba25ce88145da2c21c7ac6",
+  "evaluation_protocol": "federated_simulation_client_local_confusion_aggregation",
+  "empty_client_rebalances": [],
+  "config": {
+    "n_clients": 3,
+    "n_rounds": 5,
+    "n_qubits": 4,
+    "class_names": [
+      "Benign",
+      "DDoS",
+      "DoS",
+      "Mirai",
+      "Recon",
+      "Spoofing",
+      "Web",
+      "BruteForce",
+      "Malware"
+    ],
+    "C": 5.0,
+    "aggregation": "fed_sample",
+    "noise_quality_definition": null,
+    "class_weight_exp": 0.5,
+    "noise_weight_exp": 0.5,
+    "optimizer": "sgd",
+    "local_epochs": 3,
+    "local_epochs_by_client": null,
+    "participation_schedule": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "learning_rate": 0.2,
+    "regularization": 0.2,
+    "proximal_mu": 0.0,
+    "multiclass_strategy": "crammer_singer",
+    "kernel_subsample": 64,
+    "max_sv": 16,
+    "landmark_source": "synthetic",
+    "nystrom_ridge": 1e-06,
+    "nystrom_eigenvalue_relative_tolerance": 1e-08,
+    "nystrom_eigenvalue_absolute_tolerance": 1e-10,
+    "min_class_count_to_share": 5,
+    "angle_min": 0.0,
+    "angle_max": 3.14159265358979,
+    "nonfinite_update_fallback_max_gradient_norm": 1000000.0,
+    "seed": 123,
+    "privacy_mode": "locality",
+    "dp_randomness_mode": null,
+    "implementation_sha256": "bf88ada0db207a979ea0a24cec5dc4773593aeba95f503cebf5d24a2c4adcd9c",
+    "dp_epsilon": null,
+    "dp_delta": null,
+    "dp_clip_norm": null,
+    "dp_mechanism": null,
+    "dp_composition": null,
+    "dp_privacy_unit": null,
+    "dp_clipped_object": null,
+    "dp_sampling_assumption": "all_clients_every_round_without_subsampling",
+    "dp_rounds": null,
+    "dp_accountant": null,
+    "noise_configs": [
+      null,
+      null,
+      null
+    ]
+  },
+  "noise_model_semantics": {
+    "backend": "PennyLane default.mixed simulator",
+    "quantity": "P(0000) after the overlap circuit U_noise(x1)^dagger U_noise(x2)",
+    "gate_noise_placement": "configured channels are inserted after represented gates",
+    "two_qubit_depolarizing": "approximated by independent single-qubit depolarizing channels on both wires; not a calibrated two-qubit channel",
+    "readout": "independent symmetric bit flips applied analytically to outcome probabilities",
+    "finite_shots": "binomial sampling of the measured all-zero event",
+    "symmetric_matrix_policy": "upper triangle evaluated once and mirrored; symmetry is by construction, not proof that the underlying noisy pair function is symmetric",
+    "psd_guarantee": false,
+    "hardware_calibrated": false
+  },
+  "dp_accounting": null,
+  "client_participation": {
+    "policy": "configured_round_schedule",
+    "schedule": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "clients_per_round": 3,
+    "clients_per_round_by_round": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "sampling_amplification_used": false
+  },
+  "resumed_from": null,
+  "environment": {
+    "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.2.6"
+  },
+  "runtime_sec": 40.51750731468201,
+  "output_files": [
+    "round_metrics.csv",
+    "test_metrics.json",
+    "raw_results.csv",
+    "checkpoint_round_01.pkl",
+    "checkpoint_round_02.pkl",
+    "checkpoint_round_03.pkl",
+    "checkpoint_round_04.pkl",
+    "checkpoint_round_05.pkl"
+  ],
+  "completion_status": "success"
+}

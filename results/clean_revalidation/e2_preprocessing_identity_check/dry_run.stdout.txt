@@ -1,0 +1,161 @@
+{
+  "status": "PREFLIGHT_VALIDATED_NOT_RUN",
+  "experiment_id": "E2_rare_class_clean_seed42_reference_attempt02",
+  "config": "configs/e2_clean_rare_seed42_reference_v2.yaml",
+  "config_sha256": "8d3d3f375f2d5ed58fa82e5470957881137c1ca9d3212f6d9d70e86da28ef040",
+  "reference_v1_config_sha256": "283e4f90112e2a3e5ce6be612b5a31339630e34d2aff6502d76427f75f034a55",
+  "seed": 42,
+  "sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "artifact_paths": {
+    "train": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_data_validation\\rare_class\\seed_42\\train.npz",
+    "validation": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_data_validation\\rare_class\\seed_42\\validation.npz",
+    "test": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_data_validation\\rare_class\\seed_42\\test.npz"
+  },
+  "artifact_sha256": {
+    "train": "3b6adc3338258001fb06beb9bfbae319d4cc04097de3b711a0b4977dcfe6bacb",
+    "validation": "d1518519627f0ed22aad28ce6b5204510ef0184b718bf89e212fc4ea49d18f44",
+    "test": "3c3b39575b187d05f4c3249c6898d3c0565f3062651091f50fda45739545db92"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "clean_manifest_sha256": "974ea39c0640e9700eb15677a4fee2625258ff5231ee4fb7e5b47ef5c129db0f",
+  "e1_artifacts_match": true,
+  "class_names_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "validation": {
+      "Benign": 20,
+      "DDoS": 546,
+      "DoS": 94,
+      "Mirai": 60,
+      "Recon": 100,
+      "Spoofing": 40,
+      "Web": 100,
+      "BruteForce": 20,
+      "Malware": 20
+    },
+    "test": {
+      "Benign": 100,
+      "DDoS": 2825,
+      "DoS": 501,
+      "Mirai": 300,
+      "Recon": 453,
+      "Spoofing": 200,
+      "Web": 433,
+      "BruteForce": 100,
+      "Malware": 88
+    }
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "client_partition": [
+    {
+      "client_id": 0,
+      "n_samples": 204,
+      "partition_sha256": "0caee427428d6feeaf47f88e25baecb1dbd0e98e9463255f71b30bf99098ba91",
+      "class_supports": {
+        "Benign": 4,
+        "DDoS": 119,
+        "DoS": 22,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 4,
+        "Malware": 4
+      }
+    },
+    {
+      "client_id": 1,
+      "n_samples": 200,
+      "partition_sha256": "9f6992e52845be72e7d7052e702cfb72b2a659d0d2a4b5c9c1238db7983b32a1",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 119,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    },
+    {
+      "client_id": 2,
+      "n_samples": 196,
+      "partition_sha256": "831c1d359861422a2126facf9165487b95c6d365f737142b9c20fac2c36a61ef",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 118,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 16,
+        "Spoofing": 6,
+        "Web": 16,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    }
+  ],
+  "federated_parameters": {
+    "n_clients": 3,
+    "participation": "3/3 every round",
+    "partition": "iid_stratified",
+    "rank": 16,
+    "kernel_subsample": 64,
+    "optimizer": "sgd",
+    "learning_rate": 0.2,
+    "local_epochs": 3,
+    "rounds_max": 5,
+    "regularization": 0.2,
+    "multiclass_strategy": "crammer_singer"
+  },
+  "models": [
+    "Central-Nystrom-SVC-rank16",
+    "Fed-QKSVM-Nystrom-fed_sample",
+    "Fed-QKSVM-Nystrom-fed_class_noise"
+  ],
+  "aggregations": [
+    "fed_sample",
+    "fed_class_noise"
+  ],
+  "landmark_source": "synthetic (will be generated only on execute)",
+  "preprocessing_fit": "train only (will be fit only on execute)",
+  "kernel_computation": "not performed during dry-run",
+  "legacy_cache_used": false,
+  "output": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_revalidation\\e2_rare_seed42_attempt02",
+  "output_exists": false,
+  "training_started": false,
+  "recommended_execute_command": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\.venv-py310\\Scripts\\python.exe scripts/run_clean_e2_pilot.py --config configs/e2_clean_rare_seed42_reference_v2.yaml --seed 42 --output results/clean_revalidation/e2_rare_seed42_attempt02 --execute"
+}

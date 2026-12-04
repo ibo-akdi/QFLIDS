@@ -1,0 +1,14 @@
+{
+  "status": "RUNNING",
+  "output": "results\\supervisor_extended_validation\\central_small_attempt01\\seed7_n600",
+  "data_manifest_sha256": "ef95c268158b79c11aa52df0068cbdaf2514858f1f1bf532d8a73f0e18669d03",
+  "runner_sha256": "de0dc6ae0d586d4ee310108700099e7726f0ea3d180a09d76c63835b8fecd8cd",
+  "planned_runs": [
+    {
+      "seed": 7,
+      "train_size": 600
+    }
+  ],
+  "completed_runs": [],
+  "models_trained": true
+}

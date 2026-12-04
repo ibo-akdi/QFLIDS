@@ -1,0 +1,48 @@
+# Extended-validation protocol; this is a simulation profile, not hardware calibration.
+base_config: configs/academic_rare_class.yaml
+seeds: [42, 123, 2026]
+noise_models:
+  readout_bit_flip:
+    parameter: p_readout_error
+    levels: [0.0, 0.001, 0.01, 0.05, 0.1]
+    semantics: independent symmetric bit flip applied to measured outcome probabilities
+  depolarizing:
+    parameter: p_depolarizing
+    levels: [0.0, 0.001, 0.01, 0.05, 0.1]
+    semantics: PennyLane single-qubit DepolarizingChannel after gates; on two-wire gates independently applied to both wires at twice the configured p, capped at 1
+  phase_damping:
+    parameter: p_phase_damping
+    levels: [0.0, 0.001, 0.01, 0.05, 0.1]
+    semantics: PennyLane PhaseDamping channel after each single-qubit gate
+  amplitude_damping:
+    parameter: p_amplitude_damping
+    levels: [0.0, 0.001, 0.01, 0.05, 0.1]
+    semantics: PennyLane AmplitudeDamping channel after each single-qubit gate
+  finite_shots:
+    parameter: n_shots
+    levels: [0, 256, 1024, 4096]
+    semantics: binomial sampling of measured all-zero event; shot counts are not gate-noise rates
+client_noise_profiles:
+  low:
+    p_depolarizing: 0.001
+    p_phase_damping: 0.001
+    p_amplitude_damping: 0.0
+    p_readout_error: 0.001
+    n_shots: 0
+  medium:
+    p_depolarizing: 0.01
+    p_phase_damping: 0.005
+    p_amplitude_damping: 0.005
+    p_readout_error: 0.01
+    n_shots: 0
+  high:
+    p_depolarizing: 0.05
+    p_phase_damping: 0.025
+    p_amplitude_damping: 0.025
+    p_readout_error: 0.05
+    n_shots: 0
+protocol:
+  noise_is_simulated: true
+  hardware_calibration_claimed: false
+  noisy_kernel_psd_guaranteed: false
+  symmetrization: upper_triangle_evaluated_once_then_mirrored

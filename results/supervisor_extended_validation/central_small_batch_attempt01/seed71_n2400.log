@@ -1,0 +1,11 @@
+09:16:01 [0m[   INFO   ][0m [Preprocessor] Fitting on (2400, 46) training data...
+09:16:01 [33m[ WARNING  ][0m   Removing 8 constant columns: [np.int64(6), np.int64(12), np.int64(13), np.int64(21), np.int64(22), np.int64(23), np.int64(25), np.int64(28)]...
+09:16:01 [0m[   INFO   ][0m   PCA: 38 -> 4 dims, explained variance = 1.0000 (100.0%)
+09:16:01 [0m[   INFO   ][0m     PC1: 0.9895 (99.0%)
+09:16:01 [0m[   INFO   ][0m     PC2: 0.0101 (1.0%)
+09:16:01 [0m[   INFO   ][0m     PC3: 0.0003 (0.0%)
+09:16:01 [0m[   INFO   ][0m     PC4: 0.0001 (0.0%)
+09:16:01 [0m[   INFO   ][0m   Preprocessor fitted. Final dim: 4
+COMPLETED seed=71 n=2400 models=classical_rbf_svm_pca4,quantum_nystrom_svc_pca4,quantum_exact_svc_pca4,lightgbm_pca4,lightgbm_raw46
+ALL_SUPERVISOR_MODEL_STUDIES_COMPLETED
+{"status": "COMPLETED", "seed": 71, "train_size": 2400, "output": "results/supervisor_extended_validation/central_small_attempt02/seed71_n2400", "results_sha256": "3052e6ada836e8269b6d66daa592c2c9ac8125f1b233c6196faff3804b650628"}

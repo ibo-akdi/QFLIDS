@@ -1,0 +1,87 @@
+name: e5_clean_rare_alpha1_reference
+seeds: [42, 123, 2026]
+
+data:
+  train_csv: ""
+  val_csv: ""
+  test_csv: ""
+  n_train_quantum: 600
+  n_val_quantum: 1000
+  n_test_quantum: 5000
+  n_train_classical: 600
+  n_test_classical: 5000
+  task: multiclass
+  clean_protocol: rare_class
+  clean_data_dir: results/clean_data_validation
+  n_pca_components: 4
+  angle_range_min: 0.0
+  angle_range_max: 3.14159265358979
+  pca_random_state: 42
+  random_seed: 42
+  check_leakage: true
+
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: false
+  n_shots: 64
+
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: false
+  random_state: 42
+
+federated:
+  n_clients: 3
+  n_rounds: 5
+  client_fraction: 1.0
+  partition_type: dirichlet
+  dirichlet_alpha: 1.0
+  aggregation: uniform
+  optimizer: sgd
+  local_epochs: 3
+  learning_rate: 0.20
+  regularization: 0.20
+  multiclass_strategy: crammer_singer
+  class_weight_exponent: 0.0
+  noise_weight_exponent: 0.0
+  kernel_sharing: nystrom
+  n_nystrom_landmarks: 16
+  landmark_source: synthetic
+  kernel_subsample: 64
+  nystrom_ridge: 1.0e-6
+  nystrom_eigenvalue_relative_tolerance: 1.0e-8
+  nystrom_eigenvalue_absolute_tolerance: 1.0e-10
+  min_class_count_to_share: 5
+  checkpoint_every: 0
+  random_client_selection: false
+  random_seed: 42
+  proximal_mu: 0.0
+
+privacy:
+  mode: locality
+  dp_epsilon: .inf
+  dp_delta: 1.0e-5
+  dp_clip_norm: 1.0
+
+e5_reference:
+  protocol: rare_class_clean
+  seeds: [42, 123, 2026]
+  conditions: [raw_off, clip_only, eps_0.5, eps_1, eps_2, eps_5]
+  alpha: 1.0
+  partition_method: classwise_dirichlet
+  all_clients_every_round: true
+  aggregation: uniform
+  use_legacy_sampling_or_cache: false
+  target_delta: 1.0e-5
+  clipping_norm: 1.0
+  rounds: 5
+  gaussian_mechanism: analytic_gaussian
+  composition: basic
+  rng_mode: secure_for_gaussian_arms
+  checkpoint_selection:
+    primary: validation_fixed_9_macro_f1
+    secondary: validation_balanced_accuracy
+    tertiary: earlier_round

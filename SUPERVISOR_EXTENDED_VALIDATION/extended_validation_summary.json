@@ -1,0 +1,12 @@
+{
+  "central_cells": 80,
+  "e2_seed_count": 20,
+  "e2_new_attempt02_seeds": 10,
+  "large_10k_seed42": "INCOMPLETE; model results absent",
+  "large_25k_50k": "NOT RUN",
+  "full_regression": "400 passed, 2 warnings",
+  "data_manifest_sha256": "ef95c268158b79c11aa52df0068cbdaf2514858f1f1bf532d8a73f0e18669d03",
+  "large_data_manifest_sha256": "f95579820d29086481b4ff5c6717ad25636db51c02a26a0eef7ece07aa75a927",
+  "e2_attempt02_manifest_sha256": "db5d328660ee5ea68e8ed950b53df6747f70689046d68cfcc81c9cba5954deeb",
+  "central_batch_manifest_sha256": "2c7e4c41edfb222199b58c09bb5c38a12520445597794ecbcf0991ec12be177d"
+}

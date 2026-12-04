@@ -1,0 +1,254 @@
+{
+  "experiment_id": "E1_rare_class_clean_seed_2026",
+  "status": "COMPLETED",
+  "protocol": "rare_class",
+  "seed": 2026,
+  "config_path": "configs\\academic_rare_class_clean.yaml",
+  "config_sha256": "af34dbcd9dccb96478b71326e4ca469f08882d7ff999eadd0ae6175f5a710cb1",
+  "generation_config_sha256": "9b8db2d47a9dab1038c299742cc1ed7594320b3da884d6daa7fac8e39693f758",
+  "clean_manifest_sha256": "ad842c3da5c30dff133cfca16321bae97227bf296c0ab43a22c723f3fd034778",
+  "artifact_sha256": {
+    "train": "b7c2f9682adc6830dfae001db9483c356febe9786fcf2c9a2a6f75047c8cfa62",
+    "validation": "96857f8ad72c52712c7417116d727105b1a1622b95b4c98b54b1416f56602a2d",
+    "test": "f4ec10c7929df5597e779505e1fe78d3393e2af7a7e1bae0fdbf122fb6d09046"
+  },
+  "sample_feature_label_sha256": {
+    "train": "7ac8a7ab1f330771125d51f27d81a1bd1b1af712a9a4e0a3bd2e8745157b0d1b",
+    "validation": "365e063cde096709c147640da54129827d4a80d32b4dd29e0f95d89129ce5e74",
+    "test": "438753d66149f1584449c89738cab6c0e74d0f05a109dff83634c3ea23680684"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "dataset_sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "class_names_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "validation": {
+      "Benign": 20,
+      "DDoS": 546,
+      "DoS": 94,
+      "Mirai": 60,
+      "Recon": 100,
+      "Spoofing": 40,
+      "Web": 100,
+      "BruteForce": 20,
+      "Malware": 20
+    },
+    "test": {
+      "Benign": 100,
+      "DDoS": 2825,
+      "DoS": 501,
+      "Mirai": 300,
+      "Recon": 453,
+      "Spoofing": 200,
+      "Web": 433,
+      "BruteForce": 100,
+      "Malware": 88
+    }
+  },
+  "models": [
+    "LogisticRegression",
+    "ClassicalRBF_SVM",
+    "RandomForest",
+    "LightGBM",
+    "XGBoost",
+    "PCA4_LogisticRegression",
+    "PCA4_ClassicalRBF_SVM",
+    "PCA4_RandomForest",
+    "PCA4_LightGBM",
+    "PCA4_XGBoost",
+    "QKSVM_Centralized_Clean"
+  ],
+  "model_parameters": {
+    "raw_and_pca4_classical": "src.baselines.run_classical_baselines fixed E1 settings; LR max_iter=1000/balanced; RBF-SVC C=5/balanced; RF/LightGBM/XGBoost n_estimators=100 as implemented",
+    "qksvm": {
+      "n_qubits": 4,
+      "kernel_implementation": "compute_kernel_matrix default fixed fidelity feature-state map",
+      "config_declares_n_layers": 2,
+      "config_kernel_type_not_passed_by_historical_E1_runner": "iqp_zzfm",
+      "noise_enabled": false
+    },
+    "qksvm_and_pca4_rbf_validation_grid": {
+      "C": [
+        0.1,
+        1.0,
+        5.0,
+        10.0,
+        50.0
+      ],
+      "class_weight": [
+        "balanced",
+        null
+      ],
+      "selection_metric": "validation_macro_f1"
+    },
+    "fixed_final_comparison": {
+      "C": 5.0,
+      "class_weight": "balanced"
+    }
+  },
+  "preprocessing": {
+    "method": "RobustScaler -> PCA(4) -> MinMaxScaler([0, pi])",
+    "fit_split": "train_only",
+    "held_out_action": "transform_only"
+  },
+  "validation_selection": "QKSVM and PCA4 RBF-SVM limited grid; Macro-F1, then Balanced Accuracy, then smaller C; test excluded",
+  "classical_baselines": "fixed historical settings, no test-driven tuning; same train/test rows",
+  "metric_definition": {
+    "macro_f1": "sklearn f1_score(average='macro', zero_division=0); fixed CATEGORIES order is recorded in per-class output",
+    "per_class": "fixed nine classes; absent and unpredicted class is represented as null/zero support by project metric helper"
+  },
+  "python": "3.10.0",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.0.0",
+    "pennylane": "0.42.3"
+  },
+  "runner_sha256": "c1312db0f9f3bfcf43a2984cbf0741205a608bee239b15a6cb313de046e73a13",
+  "legacy_cache_used": false,
+  "output_directory": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_revalidation\\e1_rare_seed2026",
+  "config_snapshot": {
+    "name": "academic_rare_class_enriched_clean",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "data": {
+      "train_csv": "",
+      "test_csv": "",
+      "val_csv": "",
+      "n_train_quantum": 600,
+      "n_val_quantum": 1000,
+      "n_test_quantum": 5000,
+      "n_train_classical": 600,
+      "n_test_classical": 5000,
+      "min_train_samples_per_raw_label": 10,
+      "min_val_samples_per_raw_label": 20,
+      "min_test_samples_per_raw_label": 100,
+      "task": "multiclass",
+      "n_pca_components": 4,
+      "angle_range_min": 0.0,
+      "angle_range_max": 3.14159265358979,
+      "pca_random_state": 42,
+      "stratify": true,
+      "random_seed": 42,
+      "check_leakage": true,
+      "clean_protocol": "rare_class",
+      "clean_data_dir": "results/clean_data_validation"
+    },
+    "quantum": {
+      "n_qubits": 4,
+      "n_layers": 2,
+      "kernel_type": "iqp_zzfm",
+      "noise_enabled": false,
+      "n_shots": 64,
+      "n_noise_samples": 18,
+      "n_noise_test_samples": 18
+    },
+    "svm": {
+      "C": 5.0,
+      "class_weight": "balanced",
+      "probability": true,
+      "random_state": 42
+    },
+    "federated": {
+      "n_clients": 3,
+      "n_rounds": 2,
+      "client_fraction": 1.0,
+      "partition_type": "iid",
+      "dirichlet_alpha": 0.5,
+      "aggregation": "fed_class_noise",
+      "class_weight_exponent": 0.5,
+      "noise_weight_exponent": 0.5,
+      "kernel_sharing": "support_vectors",
+      "n_nystrom_landmarks": 8,
+      "landmark_source": "synthetic",
+      "kernel_subsample": 64,
+      "checkpoint_every": 1,
+      "random_client_selection": false,
+      "random_seed": 42
+    },
+    "privacy": {
+      "mode": "locality",
+      "dp_epsilon": Infinity,
+      "dp_delta": 1e-05,
+      "dp_clip_norm": 1.0
+    }
+  },
+  "started_utc": "2026-10-28T10:52:33Z",
+  "finished_utc": "2026-10-28T10:58:20Z",
+  "runtime_sec": 346.8986392000006,
+  "preprocessing_artifact_sha256": "db9ce7b6f2cb06526cd952855a75e8ef986788c800f5bdda4cab63d63bb7136d",
+  "kernel_train_sec": 4.4565370082855225,
+  "kernel_validation_sec": 12.034174680709839,
+  "kernel_final_test_sec": 41.91703176498413,
+  "validation_selected": {
+    "QKSVM_IQP": {
+      "C": 50.0,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.231392347741827,
+      "validation_balanced_accuracy": 0.2572680314169676
+    },
+    "PCA4_RBF_SVM": {
+      "C": 10.0,
+      "class_weight": null,
+      "validation_macro_f1": 0.22349233927044798,
+      "validation_balanced_accuracy": 0.245
+    }
+  },
+  "test_evaluation": "one final evaluation after validation selection was frozen",
+  "primary_model_count": 11,
+  "test_malware_support": 88,
+  "output_files": [
+    "data\\clean_encoded_splits.npz",
+    "data\\preprocessor.pkl",
+    "E1\\e1_per_class_metrics.csv",
+    "E1\\e1_raw_results.csv",
+    "E1\\table_model_comparison.csv",
+    "E1\\validation_selected_results.json",
+    "E1\\validation_sweep.csv",
+    "kernels\\K_test_train.npy",
+    "kernels\\K_train.npy",
+    "kernels\\K_validation_train.npy",
+    "kernels\\kernel_diagnostics.json",
+    "run_manifest.json"
+  ],
+  "comparison_table_rows": 11
+}

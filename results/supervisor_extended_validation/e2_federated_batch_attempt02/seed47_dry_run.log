@@ -1,0 +1,148 @@
+{
+  "status": "PREFLIGHT_PASS_NOT_RUN",
+  "seed": 47,
+  "data_npz_sha256": "940b85deda8334b865cd944df651733d5430ccfb6a6ffdfdd996e435d64f0b14",
+  "data_manifest_sha256": "7be15c01ea404d5f0f92f75aa6cf7f73b7d5b90e32ca397dd94857075e7d7860",
+  "source_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "dataset_sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "class_names": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "validation": {
+      "Benign": 20,
+      "DDoS": 546,
+      "DoS": 94,
+      "Mirai": 60,
+      "Recon": 100,
+      "Spoofing": 40,
+      "Web": 100,
+      "BruteForce": 20,
+      "Malware": 20
+    },
+    "test": {
+      "Benign": 100,
+      "DDoS": 2825,
+      "DoS": 501,
+      "Mirai": 300,
+      "Recon": 453,
+      "Spoofing": 200,
+      "Web": 433,
+      "BruteForce": 100,
+      "Malware": 88
+    }
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "partition_method": "iid_stratified",
+  "partition_clients": [
+    {
+      "client_id": 0,
+      "n_samples": 204,
+      "partition_sha256": "dd01c7f1bfe164a84700e144c8812bac4ea2563242e6f8a810e91b3745fadab0",
+      "class_supports": {
+        "Benign": 4,
+        "DDoS": 119,
+        "DoS": 22,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 4,
+        "Malware": 4
+      }
+    },
+    {
+      "client_id": 1,
+      "n_samples": 200,
+      "partition_sha256": "4e3f01df98b38c3c03711b80cc1af24320d2397b2f79d1551a2e69357a53df56",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 119,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    },
+    {
+      "client_id": 2,
+      "n_samples": 196,
+      "partition_sha256": "5ecd81603e6f3add9833388f00f845181318ddd5cc7c8ed9ac17b5ed7ccab825",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 118,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 16,
+        "Spoofing": 6,
+        "Web": 16,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    }
+  ],
+  "protocol_checks": {
+    "clients": true,
+    "rounds": true,
+    "all_clients": true,
+    "iid_stratified": true,
+    "optimizer": true,
+    "local_epochs": true,
+    "learning_rate": true,
+    "regularization": true,
+    "multiclass": true,
+    "rank": true,
+    "synthetic": true,
+    "subsample": true,
+    "class_weight": true,
+    "proximal_mu_zero": true,
+    "preprocess": true,
+    "rare_class": true,
+    "checkpoint_policy": true,
+    "arms": true
+  },
+  "aggregation_arms": [
+    "fed_sample",
+    "fed_class_noise"
+  ],
+  "central_comparison": false,
+  "output": "results/supervisor_extended_validation/e2_federated_attempt02/seed47_attempt02",
+  "output_created": false,
+  "training_started": false,
+  "kernel_computed": false,
+  "historical_cache_used": false
+}

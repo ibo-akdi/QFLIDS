@@ -1,0 +1,25 @@
+{
+  "protocol_id": "qfl_ids_supervisor_extended_nested_clean_v1",
+  "status": "FROZEN_BEFORE_NEW_MODEL_RUNS",
+  "seeds": [7, 11, 17, 23, 29, 31, 37, 42, 43, 47, 53, 59, 61, 67, 71, 73, 123, 2026, 27182, 31415],
+  "new_seed_values": [7, 11, 17, 23, 29, 31, 37, 43, 47, 53, 59, 61, 67, 71, 73],
+  "sample_protocol": "Rare-Class Clean nested no-replacement sample from source-owned train rows; fixed validation/test identities within seed; fit preprocessing on each training subset only; no event-level independence claim",
+  "train_sizes": [600, 1200, 2400, 4800, 10000, 25000, 50000],
+  "large_sample_seeds": [42, 123, 2026, 31415, 27182],
+  "holdout_sizes": {"validation": 1000, "test": 5000},
+  "input_features": {"raw": 46, "pca": 4},
+  "classes": ["Benign", "DDoS", "DoS", "Mirai", "Recon", "Spoofing", "Web", "BruteForce", "Malware"],
+  "preprocessing": {"scaler": "RobustScaler", "pca_components": 4, "pca_random_state": 42, "final_scaling": "MinMax [0, pi]", "fit_scope": "training split only"},
+  "central_models": {
+    "classical_rbf_svm_pca4": {"C_grid": [0.1, 1, 5, 10], "gamma_grid": ["scale", 0.25, 1.0], "class_weight": "balanced", "selection": "validation fixed-9 Macro-F1; tie: smaller C"},
+    "quantum_nystrom_svc_pca4": {"rank": 16, "landmarks": "synthetic, seed-specific", "C_grid": [0.1, 1, 5, 10], "class_weight": "balanced", "selection": "validation fixed-9 Macro-F1; tie: smaller C"},
+    "quantum_exact_svc_pca4": {"C_grid": [0.1, 1, 5, 10], "class_weight": "balanced", "selection": "validation fixed-9 Macro-F1; tie: smaller C", "planned_max_train_size": 1200},
+    "lightgbm_pca4": {"n_estimators": 180, "learning_rate": 0.05, "num_leaves": 15, "class_weight": "balanced"},
+    "lightgbm_raw46": {"n_estimators": 180, "learning_rate": 0.05, "num_leaves": 15, "class_weight": "balanced"}
+  },
+  "federated_e2": {"seeds": "all 20 listed", "arms": ["fed_sample", "fed_class_noise"], "clients": 3, "rounds": 5, "client_kernel_subsample": 64, "local_epochs": 3, "learning_rate": 0.2, "regularization": 0.2, "optimizer": "SGD", "rank": 16, "partition": "IID stratified", "checkpoint_selection": "validation fixed-9 Macro-F1, then balanced accuracy, then earlier round"},
+  "large_sample_run_gate": "Serial runs only; measure memory/runtime at 10000 before advancing. 25000/50000 SVC feasibility requires explicit memory check. Exact-kernel quantum SVC is limited to n<=1200.",
+  "natural_distribution": "Separate protocol family; not pooled with Rare-Class Clean. Requires its own versioned sampling and run plan; natural-prior results will be reported separately.",
+  "outputs": {"results_root": "results/supervisor_extended_validation/", "reports_root": "SUPERVISOR_EXTENDED_VALIDATION/"},
+  "claims_limit": "Seeds are sample/rng replicates from one CICIoT2023 source pool, not independent datasets. Descriptive summaries only; no quantum advantage, universal federated superiority, or event-level independence claim."
+}

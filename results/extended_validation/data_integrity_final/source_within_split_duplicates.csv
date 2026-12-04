@@ -1,0 +1,4 @@
+﻿split,rows,exact_duplicate_feature_groups,exact_duplicate_feature_excess_rows,exact_duplicate_feature_label_groups,exact_duplicate_feature_label_excess_rows,candidate_rows_byte_rechecked,hash_candidate_buckets_with_multiple_exact_payloads
+train,5491971,134565,134565,134565,134565,384721,0
+validation,1176851,6297,6297,6297,6297,82760,0
+test,1176851,6384,6384,6384,6384,83037,0

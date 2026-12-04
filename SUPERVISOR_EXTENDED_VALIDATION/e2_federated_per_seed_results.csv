@@ -1,0 +1,41 @@
+﻿seed,aggregation,macro_f1,balanced_accuracy,accuracy,selected_round,source
+7,fed_sample,0.10439348476463671,0.2663680719369342,0.1098,5,attempt01 validated
+7,fed_class_noise,0.10439646635577099,0.2663680719369342,0.1098,5,attempt01 validated
+11,fed_sample,0.20956450886165412,0.24549704356009114,0.5396,5,attempt01 validated
+11,fed_class_noise,0.2121315724355243,0.247935234131661,0.5386,5,attempt01 validated
+17,fed_sample,0.14750887883648067,0.27501394955941155,0.1426,4,attempt01 validated
+17,fed_class_noise,0.14632738890672747,0.27405319465147016,0.1422,4,attempt01 validated
+23,fed_sample,0.11530586084823145,0.24854323917754753,0.1538,5,attempt01 validated
+23,fed_class_noise,0.11801717106128577,0.2507644086562333,0.1564,5,attempt01 validated
+29,fed_sample,0.10833884870502433,0.2068564621135973,0.1612,5,attempt01 validated
+29,fed_class_noise,0.10665000816578714,0.20575750769513912,0.1584,5,attempt01 validated
+31,fed_sample,0.13938857467775506,0.23953109198139386,0.139,4,attempt02 validated; immutable round checkpoint extension
+31,fed_class_noise,0.13955510497334195,0.23953109198139386,0.139,4,attempt02 validated; immutable round checkpoint extension
+37,fed_sample,0.21209407822871806,0.29274833513698606,0.2358,4,attempt02 validated; immutable round checkpoint extension
+37,fed_class_noise,0.20727980168402593,0.2878063734165061,0.2314,3,attempt02 validated; immutable round checkpoint extension
+42,fed_sample,0.09491160886928911,0.23062501535607907,0.1334,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+42,fed_class_noise,0.09448421343241993,0.23036840770917122,0.1332,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+43,fed_sample,0.20802758236654972,0.24879033114280924,0.5558,2,attempt02 validated; immutable round checkpoint extension
+43,fed_class_noise,0.20786294221113732,0.2486078838446818,0.5558,2,attempt02 validated; immutable round checkpoint extension
+47,fed_sample,0.2268197996180717,0.2662557584737344,0.552,5,attempt02 validated; immutable round checkpoint extension
+47,fed_class_noise,0.22657337356148435,0.26585153251071447,0.5518,5,attempt02 validated; immutable round checkpoint extension
+53,fed_sample,0.19272961724635687,0.2399170758991272,0.5282,5,attempt02 validated; immutable round checkpoint extension
+53,fed_class_noise,0.1933329679917249,0.2449584982336532,0.5282,5,attempt02 validated; immutable round checkpoint extension
+59,fed_sample,0.13993173411282175,0.2562566778935068,0.1304,5,attempt02 validated; immutable round checkpoint extension
+59,fed_class_noise,0.13993300801454192,0.2562566778935068,0.1304,5,attempt02 validated; immutable round checkpoint extension
+61,fed_sample,0.1091732671461128,0.24078482764676076,0.1094,3,attempt02 validated; immutable round checkpoint extension
+61,fed_class_noise,0.10984460819775108,0.242047453909387,0.1096,3,attempt02 validated; immutable round checkpoint extension
+67,fed_sample,0.1565906189489368,0.22645697757676825,0.5816,2,attempt02 validated; immutable round checkpoint extension
+67,fed_class_noise,0.1565906189489368,0.22645697757676825,0.5816,2,attempt02 validated; immutable round checkpoint extension
+71,fed_sample,0.23847967988474028,0.26700245805999484,0.5486,5,attempt02 validated; immutable round checkpoint extension
+71,fed_class_noise,0.23344206607349027,0.2651982651236174,0.5494,4,attempt02 validated; immutable round checkpoint extension
+73,fed_sample,0.10367747173709627,0.23122641732979923,0.1524,5,attempt02 validated; immutable round checkpoint extension
+73,fed_class_noise,0.10381625449536529,0.23130508006332923,0.1528,5,attempt02 validated; immutable round checkpoint extension
+123,fed_sample,0.15188843816981168,0.26093000793014753,0.1574,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+123,fed_class_noise,0.15249067760738103,0.261956438517779,0.1582,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+2026,fed_sample,0.1511177476119282,0.27858270067290397,0.1432,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+2026,fed_class_noise,0.15114468252718666,0.27858270067290397,0.1432,5,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+27182,fed_sample,0.1490582650661955,0.2935258763659378,0.1252,3,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+27182,fed_class_noise,0.1462584900285853,0.29172723153969593,0.1224,3,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+31415,fed_sample,0.14460218297662153,0.24743588893781984,0.161,1,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained
+31415,fed_class_noise,0.11347779634003069,0.23036598039154108,0.147,2,prior five-seed E2 summary; seed42 selected checkpoint archive limitation retained

@@ -1,0 +1,81 @@
+name: e6_clean_rare_readout_reference
+seeds: [42, 123, 2026]
+
+data:
+  train_csv: ''
+  val_csv: ''
+  test_csv: ''
+  n_train_quantum: 600
+  n_val_quantum: 1000
+  n_test_quantum: 5000
+  n_train_classical: 600
+  n_test_classical: 5000
+  task: multiclass
+  clean_protocol: rare_class
+  clean_data_dir: results/clean_data_validation
+  n_pca_components: 4
+  angle_range_min: 0.0
+  angle_range_max: 3.14159265358979
+  pca_random_state: 42
+  random_seed: 42
+  check_leakage: true
+
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: false
+  n_shots: 0
+
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: false
+  random_state: 42
+
+e6_reference:
+  protocol: rare_class_clean_analytic_readout
+  seeds: [42, 123, 2026]
+  conditions:
+    p_0: 0.0
+    p_0.001: 0.001
+    p_0.01: 0.01
+    p_0.05: 0.05
+    p_0.1: 0.1
+  measurement_bits: 4
+  readout_model: independent_symmetric_bit_flip_analytic
+  finite_shots: false
+  gate_depolarizing_noise: false
+  phase_damping: false
+  amplitude_damping: false
+  landmark_count: 16
+  landmark_source: synthetic
+  landmark_generator: numpy_default_rng_uniform_encoded_angle_domain
+  landmark_domain: [0.0, 3.14159265358979]
+  landmark_seed_policy: experiment_seed
+  svc_c_candidates: [0.1, 1.0, 5.0, 10.0]
+  svc_class_weight: balanced
+  svc_decision_function_shape: ovr
+  svc_random_state_policy: experiment_seed
+  c_selection:
+    primary: validation_fixed_9_macro_f1
+    tie_break: smaller_C
+  primary_metric: fixed_9_macro_f1
+  secondary_metric: balanced_accuracy
+  class_order:
+    - Benign
+    - DDoS
+    - DoS
+    - Mirai
+    - Recon
+    - Spoofing
+    - Web
+    - BruteForce
+    - Malware
+  diagnostic:
+    approximation_subset_size: 64
+    approximation_subset_source: train_only
+    approximation_subset_seed_policy: experiment_seed
+    eigenvalue_relative_tolerance: 1.0e-8
+    eigenvalue_absolute_tolerance: 1.0e-10
+  use_legacy_sampling_or_cache: false

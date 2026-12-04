@@ -1,0 +1,272 @@
+{
+  "experiment_id": "E1_natural_prior_clean_seed_42",
+  "status": "COMPLETED",
+  "protocol": "natural_prior",
+  "seed": 42,
+  "config_path": "configs\\academic_natural_clean.yaml",
+  "config_sha256": "582fc9092480553af1cfc9daa097953fb121189e8ca829f87b09a6836ebca1f3",
+  "generation_config_sha256": "333181bb4c97d1891e3fefd2e8152a17ff772914707960c79a854403b02cf08f",
+  "clean_manifest_sha256": "b53aac808e8f5e80d674da641e3055397b004a247aa49156b32f034399c96d32",
+  "artifact_sha256": {
+    "train": "9e808e29bb72b94d4009fadea564fa73ae99dfe60b5c3aa4136d92d39ea4b214",
+    "validation": "930951a34e90f06981454bec7496d1f202a317dd5783a5e05cc4efbe0f7f6e3c",
+    "test": "daffd89d1380741e40051ce69182bd0722169e4c84a83ce02dc99c8c43c46e12"
+  },
+  "sample_feature_label_sha256": {
+    "train": "a299916baa0bd0b01ebe234030893110f12b814b27d4081fbde3b3d750ae89ad",
+    "validation": "e2800805d74c5a7a28bf7b1ef3fd7643e9d5efcf23903334f1d01f517a0502a0",
+    "test": "528f6e748a62d1cfb1de5ec6bf56ff9ea0389e8a5d06897426d0d603d4b75652"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "dataset_sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "class_names_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 14,
+      "DDoS": 438,
+      "DoS": 104,
+      "Mirai": 34,
+      "Recon": 4,
+      "Spoofing": 6,
+      "Web": 0,
+      "BruteForce": 0,
+      "Malware": 0
+    },
+    "validation": {
+      "Benign": 23,
+      "DDoS": 729,
+      "DoS": 173,
+      "Mirai": 56,
+      "Recon": 8,
+      "Spoofing": 11,
+      "Web": 0,
+      "BruteForce": 0,
+      "Malware": 0
+    },
+    "test": {
+      "Benign": 118,
+      "DDoS": 3637,
+      "DoS": 868,
+      "Mirai": 284,
+      "Recon": 37,
+      "Spoofing": 52,
+      "Web": 3,
+      "BruteForce": 1,
+      "Malware": 0
+    }
+  },
+  "models": [
+    "LogisticRegression",
+    "ClassicalRBF_SVM",
+    "RandomForest",
+    "LightGBM",
+    "XGBoost",
+    "PCA4_LogisticRegression",
+    "PCA4_ClassicalRBF_SVM",
+    "PCA4_RandomForest",
+    "PCA4_LightGBM",
+    "PCA4_XGBoost",
+    "QKSVM_Centralized_Clean"
+  ],
+  "model_parameters": {
+    "raw_and_pca4_classical": "src.baselines.run_classical_baselines fixed E1 settings; LR max_iter=1000/balanced; RBF-SVC C=5/balanced; RF/LightGBM/XGBoost n_estimators=100 as implemented",
+    "qksvm": {
+      "n_qubits": 4,
+      "kernel_implementation": "compute_kernel_matrix default fixed fidelity feature-state map",
+      "config_declares_n_layers": 2,
+      "config_kernel_type_not_passed_by_historical_E1_runner": "iqp_zzfm",
+      "noise_enabled": false
+    },
+    "qksvm_and_pca4_rbf_validation_grid": {
+      "C": [
+        0.1,
+        1.0,
+        5.0,
+        10.0,
+        50.0
+      ],
+      "class_weight": [
+        "balanced",
+        null
+      ],
+      "selection_metric": "validation_fixed_9_class_macro_f1"
+    },
+    "fixed_final_comparison": {
+      "C": 5.0,
+      "class_weight": "balanced"
+    }
+  },
+  "preprocessing": {
+    "method": "RobustScaler -> PCA(4) -> MinMaxScaler([0, pi])",
+    "fit_split": "train_only",
+    "held_out_action": "transform_only"
+  },
+  "validation_selection": "QKSVM and PCA4 RBF-SVM limited grid; fixed nine-class Macro-F1 (zero_division=0), then Balanced Accuracy, then smaller C; test excluded",
+  "classical_baselines": "fixed historical settings, no test-driven tuning; same train/test rows",
+  "metric_definition": {
+    "primary_macro_f1": "fixed nine-class taxonomy; sklearn f1_score(labels=all class ids, average='macro', zero_division=0)",
+    "observed_class_macro_f1": "sklearn default observed y_true/y_pred label set, reported as a secondary diagnostic",
+    "balanced_accuracy": "mean recall over classes with positive true support in this evaluation split",
+    "per_class": "zero-support recall/F1 are null (not estimable); precision is null if also never predicted, otherwise zero"
+  },
+  "python": "3.10.0",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.0.0",
+    "pennylane": "0.42.3"
+  },
+  "runner_sha256": "5869bd0288398350286f1b67607664272ed39e2603cd7614f0c71338a3024bec",
+  "legacy_cache_used": false,
+  "output_directory": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_revalidation\\e1_natural_seed42",
+  "config_snapshot": {
+    "name": "academic_natural_prior_clean",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "data": {
+      "train_csv": "",
+      "test_csv": "",
+      "val_csv": "",
+      "n_train_quantum": 600,
+      "n_val_quantum": 1000,
+      "n_test_quantum": 5000,
+      "n_train_classical": 600,
+      "n_test_classical": 5000,
+      "min_train_samples_per_raw_label": 0,
+      "min_val_samples_per_raw_label": 0,
+      "min_test_samples_per_raw_label": 0,
+      "task": "multiclass",
+      "n_pca_components": 4,
+      "angle_range_min": 0.0,
+      "angle_range_max": 3.14159265358979,
+      "pca_random_state": 42,
+      "stratify": true,
+      "random_seed": 42,
+      "check_leakage": true,
+      "clean_protocol": "natural_prior",
+      "clean_data_dir": "results/clean_data_validation"
+    },
+    "quantum": {
+      "n_qubits": 4,
+      "n_layers": 2,
+      "kernel_type": "iqp_zzfm",
+      "noise_enabled": false,
+      "n_shots": 64,
+      "n_noise_samples": 18,
+      "n_noise_test_samples": 18
+    },
+    "svm": {
+      "C": 5.0,
+      "class_weight": "balanced",
+      "probability": true,
+      "random_state": 42
+    },
+    "federated": {
+      "n_clients": 3,
+      "n_rounds": 2,
+      "client_fraction": 1.0,
+      "partition_type": "iid",
+      "dirichlet_alpha": 0.5,
+      "aggregation": "fed_class_noise",
+      "class_weight_exponent": 0.5,
+      "noise_weight_exponent": 0.5,
+      "kernel_sharing": "support_vectors",
+      "n_nystrom_landmarks": 8,
+      "landmark_source": "synthetic",
+      "kernel_subsample": 9,
+      "checkpoint_every": 1,
+      "random_client_selection": false,
+      "random_seed": 42
+    },
+    "privacy": {
+      "mode": "locality",
+      "dp_epsilon": Infinity,
+      "dp_delta": 1e-05,
+      "dp_clip_norm": 1.0
+    }
+  },
+  "started_utc": "2026-10-28T12:54:05Z",
+  "finished_utc": "2026-10-28T12:55:41Z",
+  "runtime_sec": 95.75456599999961,
+  "preprocessing_artifact_sha256": "8e926f701246d7b8ad6b711596bc3c66d9792684bd17bcfb53841a68d75e6119",
+  "kernel_train_sec": 2.0115432739257812,
+  "kernel_validation_sec": 5.546821594238281,
+  "kernel_final_test_sec": 34.53445339202881,
+  "validation_selected": {
+    "QKSVM_IQP": {
+      "C": 50.0,
+      "class_weight": null,
+      "validation_macro_f1": 0.18217084492612712,
+      "validation_macro_f1_fixed_9_class": 0.18217084492612712,
+      "validation_macro_f1_observed_class": 0.2732562673891907,
+      "validation_balanced_accuracy": 0.2840511210270347,
+      "selection_metric": "validation_fixed_9_class_macro_f1"
+    },
+    "PCA4_RBF_SVM": {
+      "C": 1.0,
+      "class_weight": null,
+      "validation_macro_f1": 0.18377175762334774,
+      "validation_macro_f1_fixed_9_class": 0.18377175762334774,
+      "validation_macro_f1_observed_class": 0.2756576364350216,
+      "validation_balanced_accuracy": 0.3106797081568955,
+      "selection_metric": "validation_fixed_9_class_macro_f1"
+    }
+  },
+  "test_evaluation": "one final evaluation after validation selection was frozen",
+  "primary_model_count": 11,
+  "test_class_supports": {
+    "Benign": 118,
+    "DDoS": 3637,
+    "DoS": 868,
+    "Mirai": 284,
+    "Recon": 37,
+    "Spoofing": 52,
+    "Web": 3,
+    "BruteForce": 1,
+    "Malware": 0
+  },
+  "output_files": [
+    "data\\clean_encoded_splits.npz",
+    "data\\preprocessor.pkl",
+    "E1\\e1_per_class_metrics.csv",
+    "E1\\e1_raw_results.csv",
+    "E1\\table_model_comparison.csv",
+    "E1\\validation_selected_results.json",
+    "E1\\validation_sweep.csv",
+    "kernels\\K_test_train.npy",
+    "kernels\\K_train.npy",
+    "kernels\\K_validation_train.npy",
+    "kernels\\kernel_diagnostics.json",
+    "run_manifest.json"
+  ],
+  "comparison_table_rows": 11
+}

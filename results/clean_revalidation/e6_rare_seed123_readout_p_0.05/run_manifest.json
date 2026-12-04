@@ -1,0 +1,34 @@
+{
+  "experiment_id": "E6_clean_rare_analytic_readout",
+  "status": "COMPLETED",
+  "seed": 123,
+  "condition": "p_0.05",
+  "readout_probability": 0.05,
+  "config_sha256": "1195cf015984cd6edf19b0695736d5da7da5b3aabbe00fdb662a0e57f0c2b488",
+  "clean_manifest_sha256": "ea163e7353ba13abc5d1ee486baa19b445c9ea580660474c9cc2013e954dc29d",
+  "e1_manifest_sha256": "989e46f6f8aba6a7baf73f5829cb7d95f1347f2049eb70e91f926f1a5e2c71d9",
+  "artifact_sha256": {
+    "train": "91bfaccc58a5f8f01ec59f088ab3e76078dfc97b11a3af211d4a7eec54677661",
+    "validation": "20da08e5513943b558695f7477dcc27b721ad3e33eb1277e275cb6450759662e",
+    "test": "1293b6abb5ccd9e15afa86adf9da9f7c02d3a941b2a4ab6fac9480453a34ae44"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "preprocessing_sha256": "fe9b5ee655c075f4c60dc7c6e3bbceabee59f27de1d7364694483cbeaf14b6d6",
+  "legacy_cache_used": false,
+  "test_used_for_model_selection": false,
+  "finished_unix": 1793368734.1399257,
+  "landmark_coordinates_sha256": "552d4d14ba456851fb4b82f005c04cfc7ae9366b6ad39491d5e50fcd0ff688a8",
+  "kernel_identity_sha256": "57ae57c51ddc539a6acfda81334261cdbe6754e1fad5e9becf9656cbb1178784",
+  "kmm_sha256": "622f0b368659b131d11e52f0c217a6b96a50eeff9a66cebb303d67d6e1c6315e",
+  "nystrom_transform_sha256": "02b3b33b39fde1159ea5d6d660b35d1029cabce4ac588fa4ed97811c0620e330",
+  "selected_C": 5.0,
+  "selected_estimator_state_sha256": "78127e2097abcba32e2077154cafac0cff65430f6ad3260f76ef85623f7021f6",
+  "final_test_estimator_state_sha256": "78127e2097abcba32e2077154cafac0cff65430f6ad3260f76ef85623f7021f6",
+  "estimator_file_sha256": "78c4f511935a314d14a7df4be45fb469a7126c4654e7103900346d4a1b264fa2",
+  "results_sha256": "a14974239be5f6f0e443f8f07d102cf426ffa9feb591e68a78f2a963233be1ac",
+  "runtime_sec": 6.647488000016892
+}

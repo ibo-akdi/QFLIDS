@@ -1,0 +1,23 @@
+name: qfl_ids
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - pennylane>=0.39.0
+    - pennylane-lightning>=0.39.0
+    - scikit-learn>=1.4.0
+    - xgboost>=2.0.0
+    - lightgbm>=4.3.0
+    - numpy>=1.26.0
+    - pandas>=2.2.0
+    - scipy>=1.11.0
+    - matplotlib>=3.8.0
+    - seaborn>=0.13.0
+    - tqdm>=4.66.0
+    - pyyaml>=6.0.1
+    - psutil>=5.9.0
+    - pytest>=8.0.0
+    - pytest-timeout>=2.3.0

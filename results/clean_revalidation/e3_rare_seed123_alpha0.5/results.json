@@ -1,0 +1,2864 @@
+{
+  "seed": 123,
+  "alpha": 0.5,
+  "methods": {
+    "fed_sample": {
+      "selected_round": 5,
+      "validation_macro_f1_fixed_9": 0.2417261608652794,
+      "validation_balanced_accuracy": 0.28524056321928665,
+      "test_metrics": {
+        "experiment_name": "federated_test",
+        "model_name": "Fed-QKSVM-Nystrom",
+        "seed": 123,
+        "task": "multiclass",
+        "n_train": 600,
+        "n_test": 5000,
+        "accuracy": 0.586,
+        "balanced_accuracy": 0.2921311819531442,
+        "macro_precision": 0.2649932388572541,
+        "macro_recall": 0.2921311819531442,
+        "macro_f1": 0.24719480827563484,
+        "observed_class_macro_f1": 0.0,
+        "macro_f1_class_scope": "",
+        "balanced_accuracy_class_scope": "",
+        "weighted_f1": 0.5698662773592231,
+        "weighted_precision": 0.578022322941612,
+        "weighted_recall": 0.586,
+        "attack_recall": 0.0,
+        "benign_recall": 0.0,
+        "fpr": 0.06351147500316073,
+        "fnr": 0.0,
+        "auc_roc": null,
+        "auc_pr": null,
+        "global_macro_f1": 0.24719480827563484,
+        "client_f1s": "[]",
+        "worst_client_f1": 0.0,
+        "best_client_f1": 0.0,
+        "client_f1_std": 0.0,
+        "fairness_gap": 0.0,
+        "kernel_target_alignment": 0.0,
+        "kernel_frobenius_norm": 0.0,
+        "noise_frobenius_distance": 0.0,
+        "noise_relative_distortion": 0.0,
+        "kernel_n_negative_eigenvalues": 0,
+        "kernel_min_eigenvalue": 0.0,
+        "train_time_sec": 10.6202073097229,
+        "inference_time_sec": 0.008894920349121094,
+        "kernel_time_sec": 34.470245599746704,
+        "total_time_sec": 45.33972787857056,
+        "memory_mb": 0.0,
+        "n_kernel_evaluations": 80000,
+        "n_circuit_executions": 80000,
+        "upload_bytes": 39986,
+        "download_bytes": 61815,
+        "total_comm_bytes": 101801,
+        "evaluation_report_upload_bytes": 0,
+        "privacy_mode": "locality",
+        "dp_epsilon": Infinity,
+        "dp_delta": 0.0,
+        "noise_level": 0.0,
+        "f1_noise_degradation": 0.0,
+        "confusion_matrix": "[[56, 0, 0, 0, 7, 15, 13, 9, 0], [10, 2346, 400, 55, 5, 7, 2, 0, 0], [1, 196, 291, 13, 0, 0, 0, 0, 0], [0, 295, 1, 4, 0, 0, 0, 0, 0], [160, 36, 38, 14, 38, 22, 125, 20, 0], [92, 0, 0, 3, 20, 21, 53, 11, 0], [197, 0, 0, 0, 36, 11, 167, 22, 0], [44, 0, 0, 1, 7, 4, 37, 7, 0], [28, 0, 0, 0, 16, 2, 37, 5, 0]]",
+        "status": "success",
+        "error_message": "",
+        "per_class_precision_benign": 0.09523809523809523,
+        "per_class_precision_ddos": 0.8165680473372781,
+        "per_class_precision_dos": 0.39863013698630134,
+        "per_class_precision_mirai": 0.044444444444444446,
+        "per_class_precision_recon": 0.29457364341085274,
+        "per_class_precision_spoofing": 0.25609756097560976,
+        "per_class_precision_web": 0.3847926267281106,
+        "per_class_precision_bruteforce": 0.0945945945945946,
+        "per_class_precision_malware": 0.0,
+        "per_class_recall_benign": 0.56,
+        "per_class_recall_ddos": 0.8304424778761061,
+        "per_class_recall_dos": 0.5808383233532934,
+        "per_class_recall_mirai": 0.013333333333333334,
+        "per_class_recall_recon": 0.08388520971302428,
+        "per_class_recall_spoofing": 0.105,
+        "per_class_recall_web": 0.3856812933025404,
+        "per_class_recall_bruteforce": 0.07,
+        "per_class_recall_malware": 0.0,
+        "per_class_f1_benign": 0.16279069767441862,
+        "per_class_f1_ddos": 0.8234468234468234,
+        "per_class_f1_dos": 0.4727863525588952,
+        "per_class_f1_mirai": 0.020512820512820516,
+        "per_class_f1_recon": 0.13058419243986255,
+        "per_class_f1_spoofing": 0.14893617021276595,
+        "per_class_f1_web": 0.38523644752018454,
+        "per_class_f1_bruteforce": 0.08045977011494253,
+        "per_class_f1_malware": 0.0,
+        "per_class_support_benign": 100,
+        "per_class_support_ddos": 2825,
+        "per_class_support_dos": 501,
+        "per_class_support_mirai": 300,
+        "per_class_support_recon": 453,
+        "per_class_support_spoofing": 200,
+        "per_class_support_web": 433,
+        "per_class_support_bruteforce": 100,
+        "per_class_support_malware": 88,
+        "global_test_loss": 3.467697395634286,
+        "global_bias_norm": 0.2768942883691481,
+        "model_type": "federated_nystrom_quantum_kernel_svm"
+      },
+      "round_metrics": [
+        {
+          "round": 1,
+          "weighted_client_train_macro_f1": 0.23715254398185326,
+          "global_val_macro_f1": 0.1541025822019416,
+          "worst_client_f1": 0.11334491243305833,
+          "best_client_f1": 0.2665825239949229,
+          "client_f1_std": 0.06671936067371198,
+          "fairness_gap": 0.15323761156186455,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "8e748f893afa",
+          "hash_after": "75f1e68c2ad8",
+          "model_delta_norm": 0.411931221235476,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 7486,
+          "cumulative_download_bytes": 12363,
+          "total_comm_bytes": 19849,
+          "round_time_sec": 10.377011775970459,
+          "aggregation_weights": [
+            0.3933333333333333,
+            0.12166666666666667,
+            0.485
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.41873615702301925,
+            0.9017277054281327,
+            0.5193290159520177
+          ],
+          "global_coefficient_norm": 0.4037662231410242,
+          "global_bias_norm": 0.08160985283030062,
+          "global_validation_loss": 3.8410353677537294,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              8,
+              1,
+              0,
+              1,
+              3,
+              4,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              52,
+              487,
+              4,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              86,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              58,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              23,
+              19,
+              2,
+              45,
+              4,
+              3,
+              0,
+              0
+            ],
+            [
+              7,
+              13,
+              1,
+              1,
+              10,
+              4,
+              4,
+              0,
+              0
+            ],
+            [
+              7,
+              37,
+              0,
+              1,
+              49,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              1,
+              6,
+              0,
+              1,
+              8,
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              9,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.22631093099178207,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.9410090446472168,
+              "update_norm": 0.41873615702301925,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.4028284549713135,
+              "nystrom_kernel_time_sec": 0.5148429870605469,
+              "nystrom_transform_time_sec": 0.002179899995098822,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.9806816577911377,
+              "update_norm": 0.9017277054281327,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.4071183204650879,
+              "nystrom_kernel_time_sec": 0.5549502372741699,
+              "nystrom_transform_time_sec": 2.2499996703118086e-05,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 1.0763845443725586,
+              "update_norm": 0.5193290159520177,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.4803504943847656,
+              "nystrom_kernel_time_sec": 0.5869741439819336,
+              "nystrom_transform_time_sec": 2.3600005079060793e-05,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.239160310588882,
+            0.11334491243305833,
+            0.2665825239949229
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 2,
+          "weighted_client_train_macro_f1": 0.2515156095205773,
+          "global_val_macro_f1": 0.17208923030047193,
+          "worst_client_f1": 0.1487458483607392,
+          "best_client_f1": 0.3064983030249137,
+          "client_f1_std": 0.06444673868627095,
+          "fairness_gap": 0.1577524546641745,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "75f1e68c2ad8",
+          "hash_after": "b72cd3a8e261",
+          "model_delta_norm": 0.3226558871024831,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 14972,
+          "cumulative_download_bytes": 24726,
+          "total_comm_bytes": 39698,
+          "round_time_sec": 0.06667327880859375,
+          "aggregation_weights": [
+            0.3933333333333333,
+            0.12166666666666667,
+            0.485
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.37254041293278073,
+            0.7955558040430674,
+            0.45058224407947495
+          ],
+          "global_coefficient_norm": 0.7162698859681622,
+          "global_bias_norm": 0.12882941656441574,
+          "global_validation_loss": 3.718344866854457,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              1,
+              2,
+              6,
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              68,
+              470,
+              4,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              79,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              53,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              2,
+              15,
+              5,
+              32,
+              4,
+              25,
+              0,
+              0
+            ],
+            [
+              14,
+              2,
+              0,
+              2,
+              5,
+              4,
+              13,
+              0,
+              0
+            ],
+            [
+              22,
+              0,
+              0,
+              0,
+              36,
+              1,
+              41,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              5,
+              1,
+              10,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              8,
+              0,
+              9,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.25129270256929837,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.007455348968505859,
+              "update_norm": 0.37254041293278073,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.009470462799072266,
+              "update_norm": 0.7955558040430674,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.008040428161621094,
+              "update_norm": 0.45058224407947495,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.3064983030249137,
+            0.1487458483607392,
+            0.23270556449530166
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 3,
+          "weighted_client_train_macro_f1": 0.30914089693230795,
+          "global_val_macro_f1": 0.1477186281677602,
+          "worst_client_f1": 0.12249630450849963,
+          "best_client_f1": 0.35175318354292073,
+          "client_f1_std": 0.10042117257291362,
+          "fairness_gap": 0.2292568790344211,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "b72cd3a8e261",
+          "hash_after": "95b8cdd5bc76",
+          "model_delta_norm": 0.26612564515829795,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 22458,
+          "cumulative_download_bytes": 37089,
+          "total_comm_bytes": 59547,
+          "round_time_sec": 0.059804677963256836,
+          "aggregation_weights": [
+            0.3933333333333333,
+            0.12166666666666667,
+            0.485
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.3393930871972529,
+            0.7588726538581179,
+            0.39580360540322784
+          ],
+          "global_coefficient_norm": 0.9729933991224272,
+          "global_bias_norm": 0.18292248219597937,
+          "global_validation_loss": 3.6195667494655663,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              1,
+              2,
+              6,
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              67,
+              469,
+              6,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              78,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              17,
+              42,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              42,
+              3,
+              14,
+              4,
+              8,
+              4,
+              23,
+              2,
+              0
+            ],
+            [
+              16,
+              2,
+              0,
+              1,
+              4,
+              4,
+              13,
+              0,
+              0
+            ],
+            [
+              46,
+              0,
+              0,
+              0,
+              12,
+              1,
+              40,
+              1,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              2,
+              2,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              6,
+              0,
+              9,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.22768494704664916,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.010676145553588867,
+              "update_norm": 0.3393930871972529,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.00943446159362793,
+              "update_norm": 0.7588726538581179,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.009560346603393555,
+              "update_norm": 0.39580360540322784,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.3143310657596372,
+            0.12249630450849963,
+            0.35175318354292073
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 4,
+          "weighted_client_train_macro_f1": 0.2756700569626895,
+          "global_val_macro_f1": 0.14476248119376553,
+          "worst_client_f1": 0.10361393459097826,
+          "best_client_f1": 0.35190476190476194,
+          "client_f1_std": 0.10142001864452364,
+          "fairness_gap": 0.24829082731378369,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "95b8cdd5bc76",
+          "hash_after": "d03a2606d65d",
+          "model_delta_norm": 0.22023714879063758,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 29944,
+          "cumulative_download_bytes": 49452,
+          "total_comm_bytes": 79396,
+          "round_time_sec": 0.05489397048950195,
+          "aggregation_weights": [
+            0.3933333333333333,
+            0.12166666666666667,
+            0.485
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.31382443161918294,
+            0.7358780189300805,
+            0.35107306912721786
+          ],
+          "global_coefficient_norm": 1.1851769513954218,
+          "global_bias_norm": 0.23309748460647375,
+          "global_validation_loss": 3.5406815306574537,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              0,
+              3,
+              4,
+              2,
+              2,
+              0
+            ],
+            [
+              3,
+              70,
+              462,
+              10,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              78,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              34,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              43,
+              4,
+              13,
+              4,
+              8,
+              3,
+              23,
+              2,
+              0
+            ],
+            [
+              18,
+              2,
+              0,
+              1,
+              2,
+              3,
+              13,
+              1,
+              0
+            ],
+            [
+              51,
+              0,
+              0,
+              0,
+              7,
+              1,
+              40,
+              1,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              1,
+              2,
+              8,
+              1,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              5,
+              0,
+              9,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.225517669879372,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.0075991153717041016,
+              "update_norm": 0.31382443161918294,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.008501052856445312,
+              "update_norm": 0.7358780189300805,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.010352611541748047,
+              "update_norm": 0.35107306912721786,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.23488953914485833,
+            0.10361393459097826,
+            0.35190476190476194
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 5,
+          "weighted_client_train_macro_f1": 0.3874315433039601,
+          "global_val_macro_f1": 0.2417261608652794,
+          "worst_client_f1": 0.1844704952581665,
+          "best_client_f1": 0.482536365294986,
+          "client_f1_std": 0.1216851688967695,
+          "fairness_gap": 0.2980658700368195,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "d03a2606d65d",
+          "hash_after": "472664357514",
+          "model_delta_norm": 0.18268934033280507,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 37430,
+          "cumulative_download_bytes": 61815,
+          "total_comm_bytes": 99245,
+          "round_time_sec": 0.06182360649108887,
+          "aggregation_weights": [
+            0.3933333333333333,
+            0.12166666666666667,
+            0.485
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.29546120723172636,
+            0.7188388477873392,
+            0.31560090636790733
+          ],
+          "global_coefficient_norm": 1.3608500703506337,
+          "global_bias_norm": 0.2768942883691481,
+          "global_validation_loss": 3.4771616454742604,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              10,
+              0,
+              0,
+              0,
+              2,
+              4,
+              2,
+              2,
+              0
+            ],
+            [
+              3,
+              452,
+              77,
+              13,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              32,
+              59,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              59,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              44,
+              9,
+              8,
+              4,
+              7,
+              3,
+              23,
+              2,
+              0
+            ],
+            [
+              18,
+              2,
+              0,
+              1,
+              2,
+              3,
+              12,
+              2,
+              0
+            ],
+            [
+              51,
+              0,
+              0,
+              0,
+              7,
+              1,
+              40,
+              1,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              1,
+              2,
+              8,
+              1,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              0,
+              1,
+              0,
+              9,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.28524056321928665,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.009033203125,
+              "update_norm": 0.29546120723172636,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.0064008235931396484,
+              "update_norm": 0.7188388477873392,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.008039712905883789,
+              "update_norm": 0.31560090636790733,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.3329427861342755,
+            0.1844704952581665,
+            0.482536365294986
+          ],
+          "client_metric_upload_bytes": 237
+        }
+      ],
+      "aggregation_weights": [
+        [
+          0.3933333333333333,
+          0.12166666666666667,
+          0.485
+        ],
+        [
+          0.3933333333333333,
+          0.12166666666666667,
+          0.485
+        ],
+        [
+          0.3933333333333333,
+          0.12166666666666667,
+          0.485
+        ],
+        [
+          0.3933333333333333,
+          0.12166666666666667,
+          0.485
+        ],
+        [
+          0.3933333333333333,
+          0.12166666666666667,
+          0.485
+        ]
+      ],
+      "runtime_sec": 45.35938096046448,
+      "communication_bytes": 101801,
+      "checkpoint_path": "fed_sample\\selected_validation_checkpoint.pkl",
+      "checkpoint_sha256": "965f7df7fe772847643f408f56e0a0e38a5f0e49315cab664e33d53f8e530315",
+      "selected_model_state_hash": "472664357514",
+      "final_test_model_state_hash": "472664357514",
+      "selected_state_matches_final_test_state": true
+    },
+    "fed_class_noise": {
+      "selected_round": 5,
+      "validation_macro_f1_fixed_9": 0.22069241795717762,
+      "validation_balanced_accuracy": 0.24644428857194814,
+      "test_metrics": {
+        "experiment_name": "federated_test",
+        "model_name": "Fed-QKSVM-Nystrom",
+        "seed": 123,
+        "task": "multiclass",
+        "n_train": 600,
+        "n_test": 5000,
+        "accuracy": 0.5824,
+        "balanced_accuracy": 0.26305167419898484,
+        "macro_precision": 0.24368288894268744,
+        "macro_recall": 0.26305167419898484,
+        "macro_f1": 0.23196813146709497,
+        "observed_class_macro_f1": 0.0,
+        "macro_f1_class_scope": "",
+        "balanced_accuracy_class_scope": "",
+        "weighted_f1": 0.5548691646724958,
+        "weighted_precision": 0.5442430345561383,
+        "weighted_recall": 0.5824,
+        "attack_recall": 0.0,
+        "benign_recall": 0.0,
+        "fpr": 0.06858912826538077,
+        "fnr": 0.0,
+        "auc_roc": null,
+        "auc_pr": null,
+        "global_macro_f1": 0.23196813146709497,
+        "client_f1s": "[]",
+        "worst_client_f1": 0.0,
+        "best_client_f1": 0.0,
+        "client_f1_std": 0.0,
+        "fairness_gap": 0.0,
+        "kernel_target_alignment": 0.0,
+        "kernel_frobenius_norm": 0.0,
+        "noise_frobenius_distance": 0.0,
+        "noise_relative_distortion": 0.0,
+        "kernel_n_negative_eigenvalues": 0,
+        "kernel_min_eigenvalue": 0.0,
+        "train_time_sec": 10.181750535964966,
+        "inference_time_sec": 0.009252309799194336,
+        "kernel_time_sec": 31.365979433059692,
+        "total_time_sec": 41.67532300949097,
+        "memory_mb": 0.0,
+        "n_kernel_evaluations": 80000,
+        "n_circuit_executions": 80000,
+        "upload_bytes": 39986,
+        "download_bytes": 61815,
+        "total_comm_bytes": 101801,
+        "evaluation_report_upload_bytes": 0,
+        "privacy_mode": "locality",
+        "dp_epsilon": Infinity,
+        "dp_delta": 0.0,
+        "noise_level": 0.0,
+        "f1_noise_degradation": 0.0,
+        "confusion_matrix": "[[54, 0, 0, 0, 7, 24, 7, 8, 0], [10, 2501, 244, 55, 5, 9, 1, 0, 0], [1, 369, 118, 13, 0, 0, 0, 0, 0], [0, 295, 1, 4, 0, 0, 0, 0, 0], [138, 36, 34, 18, 54, 54, 96, 20, 3], [83, 1, 0, 3, 27, 38, 37, 11, 0], [150, 0, 0, 0, 82, 44, 136, 20, 1], [38, 0, 0, 1, 11, 11, 31, 7, 1], [24, 0, 0, 0, 20, 6, 33, 5, 0]]",
+        "status": "success",
+        "error_message": "",
+        "per_class_precision_benign": 0.10843373493975904,
+        "per_class_precision_ddos": 0.7810743285446596,
+        "per_class_precision_dos": 0.2972292191435768,
+        "per_class_precision_mirai": 0.0425531914893617,
+        "per_class_precision_recon": 0.2621359223300971,
+        "per_class_precision_spoofing": 0.20430107526881722,
+        "per_class_precision_web": 0.39882697947214074,
+        "per_class_precision_bruteforce": 0.09859154929577464,
+        "per_class_precision_malware": 0.0,
+        "per_class_recall_benign": 0.54,
+        "per_class_recall_ddos": 0.8853097345132743,
+        "per_class_recall_dos": 0.23552894211576847,
+        "per_class_recall_mirai": 0.013333333333333334,
+        "per_class_recall_recon": 0.11920529801324503,
+        "per_class_recall_spoofing": 0.19,
+        "per_class_recall_web": 0.3140877598152425,
+        "per_class_recall_bruteforce": 0.07,
+        "per_class_recall_malware": 0.0,
+        "per_class_f1_benign": 0.18060200668896323,
+        "per_class_f1_ddos": 0.8299319727891157,
+        "per_class_f1_dos": 0.26280623608017817,
+        "per_class_f1_mirai": 0.02030456852791878,
+        "per_class_f1_recon": 0.16388467374810317,
+        "per_class_f1_spoofing": 0.19689119170984457,
+        "per_class_f1_web": 0.351421188630491,
+        "per_class_f1_bruteforce": 0.08187134502923978,
+        "per_class_f1_malware": 0.0,
+        "per_class_support_benign": 100,
+        "per_class_support_ddos": 2825,
+        "per_class_support_dos": 501,
+        "per_class_support_mirai": 300,
+        "per_class_support_recon": 453,
+        "per_class_support_spoofing": 200,
+        "per_class_support_web": 433,
+        "per_class_support_bruteforce": 100,
+        "per_class_support_malware": 88,
+        "global_test_loss": 3.457374709377195,
+        "global_bias_norm": 0.2669293320617814,
+        "model_type": "federated_nystrom_quantum_kernel_svm"
+      },
+      "round_metrics": [
+        {
+          "round": 1,
+          "weighted_client_train_macro_f1": 0.18862345317576687,
+          "global_val_macro_f1": 0.15068636598401852,
+          "worst_client_f1": 0.11795051691050536,
+          "best_client_f1": 0.24753127057274524,
+          "client_f1_std": 0.05588078421547629,
+          "fairness_gap": 0.12958075366223987,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "8e748f893afa",
+          "hash_after": "f1f20645106c",
+          "model_delta_norm": 0.4046846162337772,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 7486,
+          "cumulative_download_bytes": 12363,
+          "total_comm_bytes": 19849,
+          "round_time_sec": 9.926123142242432,
+          "aggregation_weights": [
+            0.4555534058921036,
+            0.10675749643956807,
+            0.4376890976683283
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.41873615702301925,
+            0.9017277054281327,
+            0.5193290159520177
+          ],
+          "global_coefficient_norm": 0.39836090591530804,
+          "global_bias_norm": 0.07126168153092245,
+          "global_validation_loss": 3.836910911324499,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              8,
+              1,
+              0,
+              1,
+              3,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              65,
+              474,
+              4,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              85,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              58,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              23,
+              19,
+              2,
+              45,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              13,
+              1,
+              1,
+              10,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              38,
+              0,
+              1,
+              49,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              7,
+              0,
+              1,
+              8,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              9,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.2294410672070247,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.8611128330230713,
+              "update_norm": 0.41873615702301925,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.4063551425933838,
+              "nystrom_kernel_time_sec": 0.4456043243408203,
+              "nystrom_transform_time_sec": 2.1200001356191933e-05,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.9794731140136719,
+              "update_norm": 0.9017277054281327,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.4627506732940674,
+              "nystrom_kernel_time_sec": 0.5065739154815674,
+              "nystrom_transform_time_sec": 2.099999983329326e-05,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 1.0837182998657227,
+              "update_norm": 0.5193290159520177,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.5129024982452393,
+              "nystrom_kernel_time_sec": 0.5573031902313232,
+              "nystrom_transform_time_sec": 2.030000905506313e-05,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.24753127057274524,
+            0.11795051691050536,
+            0.14454926624737943
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 2,
+          "weighted_client_train_macro_f1": 0.21267041470205478,
+          "global_val_macro_f1": 0.18601643604287343,
+          "worst_client_f1": 0.12694072844448784,
+          "best_client_f1": 0.26688838498362305,
+          "client_f1_std": 0.05788810523917821,
+          "fairness_gap": 0.1399476565391352,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "f1f20645106c",
+          "hash_after": "6db60ab6cd63",
+          "model_delta_norm": 0.3194307146388166,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 14972,
+          "cumulative_download_bytes": 24726,
+          "total_comm_bytes": 39698,
+          "round_time_sec": 0.057917118072509766,
+          "aggregation_weights": [
+            0.4555534058921036,
+            0.10675749643956807,
+            0.4376890976683283
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.36803823492184323,
+            0.8038543217717835,
+            0.45213019747657024
+          ],
+          "global_coefficient_norm": 0.7082145620491879,
+          "global_bias_norm": 0.11853750052061054,
+          "global_validation_loss": 3.711175821935419,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              8,
+              0,
+              0,
+              1,
+              3,
+              7,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              68,
+              470,
+              4,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              79,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              49,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              15,
+              5,
+              44,
+              8,
+              21,
+              0,
+              0
+            ],
+            [
+              10,
+              2,
+              0,
+              2,
+              9,
+              7,
+              10,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0,
+              0,
+              43,
+              8,
+              34,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              6,
+              4,
+              7,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              8,
+              1,
+              8,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.25962603590263167,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.009554386138916016,
+              "update_norm": 0.36803823492184323,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.007658720016479492,
+              "update_norm": 0.8038543217717835,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.007437705993652344,
+              "update_norm": 0.45213019747657024,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.26688838498362305,
+            0.12694072844448784,
+            0.1771500089397461
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 3,
+          "weighted_client_train_macro_f1": 0.2736190602634035,
+          "global_val_macro_f1": 0.16143950751676195,
+          "worst_client_f1": 0.11971852673072185,
+          "best_client_f1": 0.29561728395061726,
+          "client_f1_std": 0.0812411305941218,
+          "fairness_gap": 0.1758987572198954,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "6db60ab6cd63",
+          "hash_after": "091c5ff68975",
+          "model_delta_norm": 0.2640162744136284,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 22458,
+          "cumulative_download_bytes": 37089,
+          "total_comm_bytes": 59547,
+          "round_time_sec": 0.05853986740112305,
+          "aggregation_weights": [
+            0.4555534058921036,
+            0.10675749643956807,
+            0.4376890976683283
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.3311953160169188,
+            0.7699198020567486,
+            0.3992281895342823
+          ],
+          "global_coefficient_norm": 0.9632680633067066,
+          "global_bias_norm": 0.17313204515687863,
+          "global_validation_loss": 3.610099951280399,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              1,
+              2,
+              7,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              65,
+              468,
+              9,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              78,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              40,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              33,
+              3,
+              14,
+              4,
+              17,
+              6,
+              21,
+              2,
+              0
+            ],
+            [
+              15,
+              2,
+              0,
+              2,
+              3,
+              8,
+              9,
+              1,
+              0
+            ],
+            [
+              29,
+              0,
+              0,
+              0,
+              29,
+              10,
+              31,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              5,
+              4,
+              6,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              8,
+              1,
+              8,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.23838905775075986,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.0075588226318359375,
+              "update_norm": 0.3311953160169188,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.014142036437988281,
+              "update_norm": 0.7699198020567486,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.007819414138793945,
+              "update_norm": 0.3992281895342823,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.29561728395061726,
+            0.11971852673072185,
+            0.2882611200508572
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 4,
+          "weighted_client_train_macro_f1": 0.27201627370804815,
+          "global_val_macro_f1": 0.16086237834805234,
+          "worst_client_f1": 0.12181869369369369,
+          "best_client_f1": 0.29129412366127344,
+          "client_f1_std": 0.07926100961980498,
+          "fairness_gap": 0.16947542996757975,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "091c5ff68975",
+          "hash_after": "15f45d364a71",
+          "model_delta_norm": 0.21889982759038218,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 29944,
+          "cumulative_download_bytes": 49452,
+          "total_comm_bytes": 79396,
+          "round_time_sec": 0.06531476974487305,
+          "aggregation_weights": [
+            0.4555534058921036,
+            0.10675749643956807,
+            0.4376890976683283
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.30247005746501227,
+            0.7484676511824617,
+            0.3564815693082032
+          ],
+          "global_coefficient_norm": 1.1744404276203848,
+          "global_bias_norm": 0.22329183303586048,
+          "global_validation_loss": 3.5292020254503984,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              1,
+              2,
+              5,
+              1,
+              2,
+              0
+            ],
+            [
+              3,
+              75,
+              454,
+              13,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              78,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              59,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              38,
+              5,
+              12,
+              4,
+              13,
+              5,
+              21,
+              2,
+              0
+            ],
+            [
+              15,
+              2,
+              0,
+              1,
+              4,
+              9,
+              8,
+              1,
+              0
+            ],
+            [
+              40,
+              0,
+              0,
+              0,
+              18,
+              11,
+              30,
+              1,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              3,
+              4,
+              6,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              7,
+              2,
+              7,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.23764628200798413,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.006025552749633789,
+              "update_norm": 0.30247005746501227,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.009792089462280273,
+              "update_norm": 0.7484676511824617,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.007975101470947266,
+              "update_norm": 0.3564815693082032,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.29129412366127344,
+            0.12181869369369369,
+            0.28858654572940284
+          ],
+          "client_metric_upload_bytes": 237
+        },
+        {
+          "round": 5,
+          "weighted_client_train_macro_f1": 0.3422245744766361,
+          "global_val_macro_f1": 0.22069241795717762,
+          "worst_client_f1": 0.20851760851760853,
+          "best_client_f1": 0.410341240116521,
+          "client_f1_std": 0.08239648995560013,
+          "fairness_gap": 0.20182363159891248,
+          "n_global_sv": 16,
+          "nystrom_rank": 16,
+          "n_global_samples": 600,
+          "state_changed": true,
+          "optimizer_numerical_fallback": false,
+          "hash_before": "15f45d364a71",
+          "hash_after": "41f9e480e506",
+          "model_delta_norm": 0.18190877078378903,
+          "round_upload_bytes": 7486,
+          "round_download_bytes": 12363,
+          "cumulative_upload_bytes": 37430,
+          "cumulative_download_bytes": 61815,
+          "total_comm_bytes": 99245,
+          "round_time_sec": 0.07385563850402832,
+          "aggregation_weights": [
+            0.4555534058921036,
+            0.10675749643956807,
+            0.4376890976683283
+          ],
+          "aggregation_rule": "weighted_mean",
+          "client_update_norms": [
+            0.2812365879611101,
+            0.7325098186474167,
+            0.32280945943783046
+          ],
+          "global_coefficient_norm": 1.3495799133060795,
+          "global_bias_norm": 0.2669293320617814,
+          "global_validation_loss": 3.46392539750557,
+          "client_kernel_quality": [
+            0.49,
+            0.45,
+            0.34
+          ],
+          "client_gradient_subsample_class_counts": [
+            {
+              "client_id": 0,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 24,
+                "DoS": 11,
+                "Recon": 8,
+                "Web": 10
+              }
+            },
+            {
+              "client_id": 1,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10
+              }
+            },
+            {
+              "client_id": 2,
+              "n_gradient_samples": 64,
+              "class_counts": {
+                "DDoS": 44
+              }
+            }
+          ],
+          "validation_report_upload_bytes": 2556,
+          "global_validation_confusion_matrix": [
+            [
+              9,
+              0,
+              0,
+              0,
+              3,
+              5,
+              1,
+              2,
+              0
+            ],
+            [
+              3,
+              479,
+              50,
+              13,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              69,
+              22,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              59,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              41,
+              8,
+              9,
+              4,
+              10,
+              5,
+              21,
+              2,
+              0
+            ],
+            [
+              17,
+              2,
+              0,
+              1,
+              3,
+              8,
+              8,
+              1,
+              0
+            ],
+            [
+              41,
+              0,
+              0,
+              0,
+              17,
+              12,
+              29,
+              1,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              2,
+              4,
+              6,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              7,
+              2,
+              7,
+              0,
+              0
+            ]
+          ],
+          "global_val_balanced_accuracy": 0.24644428857194814,
+          "selected_client_ids": [
+            0,
+            1,
+            2
+          ],
+          "client_training_records": [
+            {
+              "client_id": 0,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.015463829040527344,
+              "update_norm": 0.2812365879611101,
+              "n_samples": 236,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 24,
+                "DoS": 11,
+                "Mirai": 2,
+                "Recon": 8,
+                "Spoofing": 2,
+                "Web": 10,
+                "BruteForce": 2,
+                "Malware": 3
+              }
+            },
+            {
+              "client_id": 1,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.010570287704467773,
+              "update_norm": 0.7325098186474167,
+              "n_samples": 73,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 1,
+                "DDoS": 34,
+                "DoS": 6,
+                "Mirai": 5,
+                "Recon": 10,
+                "Spoofing": 4,
+                "Web": 4,
+                "BruteForce": 0,
+                "Malware": 0
+              }
+            },
+            {
+              "client_id": 2,
+              "local_epochs": 3,
+              "optimizer_steps": 3,
+              "local_training_time_sec": 0.00900888442993164,
+              "update_norm": 0.32280945943783046,
+              "n_samples": 291,
+              "local_kernel_time_sec": 0.0,
+              "nystrom_kernel_time_sec": 0.0,
+              "nystrom_transform_time_sec": 0.0,
+              "gradient_subsample_size": 64,
+              "gradient_subsample_class_counts": {
+                "Benign": 2,
+                "DDoS": 44,
+                "DoS": 4,
+                "Mirai": 4,
+                "Recon": 3,
+                "Spoofing": 2,
+                "Web": 3,
+                "BruteForce": 1,
+                "Malware": 1
+              }
+            }
+          ],
+          "total_local_epochs": 9,
+          "total_optimizer_steps": 9,
+          "client_f1s": [
+            0.3081128747795414,
+            0.20851760851760853,
+            0.410341240116521
+          ],
+          "client_metric_upload_bytes": 237
+        }
+      ],
+      "aggregation_weights": [
+        [
+          0.4555534058921036,
+          0.10675749643956807,
+          0.4376890976683283
+        ],
+        [
+          0.4555534058921036,
+          0.10675749643956807,
+          0.4376890976683283
+        ],
+        [
+          0.4555534058921036,
+          0.10675749643956807,
+          0.4376890976683283
+        ],
+        [
+          0.4555534058921036,
+          0.10675749643956807,
+          0.4376890976683283
+        ],
+        [
+          0.4555534058921036,
+          0.10675749643956807,
+          0.4376890976683283
+        ]
+      ],
+      "runtime_sec": 41.685776233673096,
+      "communication_bytes": 101801,
+      "checkpoint_path": "fed_class_noise\\selected_validation_checkpoint.pkl",
+      "checkpoint_sha256": "a4ffa1f61da0e5cd0dfdc9b250164f9f6c2898317148ceabecb2f53d0e242f08",
+      "selected_model_state_hash": "41f9e480e506",
+      "final_test_model_state_hash": "41f9e480e506",
+      "selected_state_matches_final_test_state": true
+    }
+  },
+  "shared_provenance": {
+    "partition_fingerprint": "20767001278dead886d4ce213193d91a7147452bde52d97f8113ca5192f4af77",
+    "landmark_sha256": "af6f27f920b5e9a3d836e866bf49d49b3fb46e63412f12ee022bf6b5173b69bf",
+    "nystrom_transform_sha256": "8b520a3dddd56d219d45d884ddf5684fb30e74e496ba25ce88145da2c21c7ac6",
+    "initial_state_hash": "8e748f893afa"
+  }
+}

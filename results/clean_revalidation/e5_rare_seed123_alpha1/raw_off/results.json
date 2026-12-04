@@ -1,0 +1,313 @@
+{
+  "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed123_raw_off",
+  "seed": 123,
+  "condition": "raw_off",
+  "class_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "test_metrics": {
+    "accuracy": 0.1444,
+    "balanced_accuracy": 0.18546772690811783,
+    "macro_f1_fixed_9": 0.09849469606945584,
+    "weighted_f1": 0.06666550557237708,
+    "per_class": {
+      "Benign": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 100
+      },
+      "DDoS": {
+        "precision": 0.14285714285714285,
+        "recall": 0.0007079646017699115,
+        "f1": 0.001408946812257837,
+        "support": 2825
+      },
+      "DoS": {
+        "precision": 0.11606313834726091,
+        "recall": 0.998003992015968,
+        "f1": 0.20794343938448742,
+        "support": 501
+      },
+      "Mirai": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+      },
+      "Recon": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 453
+      },
+      "Spoofing": {
+        "precision": 0.25675675675675674,
+        "recall": 0.285,
+        "f1": 0.2701421800947867,
+        "support": 200
+      },
+      "Web": {
+        "precision": 0.4122137404580153,
+        "recall": 0.3741339491916859,
+        "f1": 0.3922518159806295,
+        "support": 433
+      },
+      "BruteForce": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 100
+      },
+      "Malware": {
+        "precision": 0.020833333333333332,
+        "recall": 0.011363636363636364,
+        "f1": 0.014705882352941178,
+        "support": 88
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        41,
+        0,
+        0,
+        41,
+        11,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        2811,
+        0,
+        0,
+        9,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        500,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        298,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        267,
+        0,
+        0,
+        34,
+        128,
+        1,
+        18
+      ],
+      [
+        0,
+        5,
+        90,
+        3,
+        5,
+        57,
+        27,
+        2,
+        11
+      ],
+      [
+        0,
+        0,
+        204,
+        0,
+        0,
+        56,
+        162,
+        2,
+        9
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0,
+        13,
+        34,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        45,
+        0,
+        0,
+        11,
+        30,
+        1,
+        1
+      ]
+    ],
+    "n_test": 5000
+  },
+  "validation_selected": {
+    "round": 1,
+    "macro_f1_fixed_9": 0.09575354866426437,
+    "balanced_accuracy": 0.1840923890923891,
+    "selected_model_state_hash_12": "b70d4accbe8d"
+  },
+  "round_metrics": [
+    {
+      "round": 1,
+      "validation_macro_f1_fixed_9": 0.09575354866426437,
+      "validation_balanced_accuracy": 0.1840923890923891,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7214,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 19577,
+      "round_runtime_sec": 10.065340000001015
+    },
+    {
+      "round": 2,
+      "validation_macro_f1_fixed_9": 0.09061157675724223,
+      "validation_balanced_accuracy": 0.18929588929588928,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7214,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 39154,
+      "round_runtime_sec": 0.03243799999472685
+    },
+    {
+      "round": 3,
+      "validation_macro_f1_fixed_9": 0.09291345877053105,
+      "validation_balanced_accuracy": 0.2202651564353692,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7214,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 58731,
+      "round_runtime_sec": 0.025054499972611666
+    },
+    {
+      "round": 4,
+      "validation_macro_f1_fixed_9": 0.089143390567123,
+      "validation_balanced_accuracy": 0.2166574009127201,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7214,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 78308,
+      "round_runtime_sec": 0.027098099992144853
+    },
+    {
+      "round": 5,
+      "validation_macro_f1_fixed_9": 0.07936793151270835,
+      "validation_balanced_accuracy": 0.1313931970314949,
+      "aggregation_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effective_nystrom_rank": 16,
+      "round_upload_bytes": 7214,
+      "round_download_bytes": 12363,
+      "total_communication_bytes": 97885,
+      "round_runtime_sec": 0.02748950000386685
+    }
+  ],
+  "privacy_dispatch": {
+    "dispatch": "locality",
+    "clipping": false,
+    "gaussian_noise": false,
+    "target_epsilon": null,
+    "target_delta": null,
+    "privacy_accounting": null,
+    "clip_norm": null,
+    "sigma": null,
+    "rng_mode": null
+  },
+  "communication": {
+    "upload_bytes": 38626,
+    "download_bytes": 61815,
+    "total_bytes": 100441,
+    "measurement": "serialized in-process message accounting; not a physical network measurement"
+  },
+  "runtime": {
+    "training_rounds_sec_sum": 10.177420099964365,
+    "end_to_end_sec": 43.315765400009695
+  },
+  "checkpoint": {
+    "path": "selected_validation_checkpoint_round_01.pkl",
+    "file_sha256": "677a5a3861984d71c70694a02d2e74cb0d64f0ce43cdddfdf3b9eb2032c7db3d",
+    "selected_model_state_hash_12": "b70d4accbe8d",
+    "final_test_model_state_hash_12": "b70d4accbe8d",
+    "selected_state_matches_final_test_state": true,
+    "public_distribution_warning": "Checkpoint/model and validation-selected metadata are not covered by end-to-end DP accounting."
+  },
+  "provenance": {
+    "experiment_id": "E5_clean_rare_alpha1_client_update_utility_seed123_raw_off",
+    "seed": 123,
+    "condition": "raw_off",
+    "config_sha256": "e222620276406a5dd8984b45c8e382d7828b19deb33a2d5cb7a32e71ee175e7f",
+    "clean_manifest_sha256": "ea163e7353ba13abc5d1ee486baa19b445c9ea580660474c9cc2013e954dc29d",
+    "e1_manifest_sha256": "989e46f6f8aba6a7baf73f5829cb7d95f1347f2049eb70e91f926f1a5e2c71d9",
+    "e1_preprocessor_sha256": "fe9b5ee655c075f4c60dc7c6e3bbceabee59f27de1d7364694483cbeaf14b6d6",
+    "dataset_fingerprint_sha256": "2c9bb2e7c9f05fcc40386062150070a1e7b8bbfb7d74c81390b949e2e6bd42c1",
+    "partition_fingerprint_sha256": "870f115855f775945af8dc5d6667e40d6401523ae7b6e01b8518a4cf15dda53d",
+    "landmark_sha256": "af6f27f920b5e9a3d836e866bf49d49b3fb46e63412f12ee022bf6b5173b69bf",
+    "nystrom_transform_sha256": "8b520a3dddd56d219d45d884ddf5684fb30e74e496ba25ce88145da2c21c7ac6",
+    "initial_model_state_hash": "8e748f893afa",
+    "e3_alpha1_reference_sha256": "83f4d8df3bb9dba4c5c479d2d5e99b050b8e3de09d6ad25572214ebe7035544d",
+    "effective_nystrom_rank": 16,
+    "aggregation": "uniform",
+    "clients_per_round": 3
+  },
+  "client_private_diagnostics_persisted": false,
+  "test_used_for_checkpoint_selection": false,
+  "legacy_cache_used": false
+}

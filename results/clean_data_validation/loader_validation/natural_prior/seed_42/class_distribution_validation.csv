@@ -1,0 +1,10 @@
+split,class_id,class_name,count,fraction
+validation,0,Benign,23,0.023
+validation,1,DDoS,729,0.729
+validation,2,DoS,173,0.173
+validation,3,Mirai,56,0.056
+validation,4,Recon,8,0.008
+validation,5,Spoofing,11,0.011
+validation,6,Web,0,0.0
+validation,7,BruteForce,0,0.0
+validation,8,Malware,0,0.0

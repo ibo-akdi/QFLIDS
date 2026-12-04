@@ -1,0 +1,34 @@
+{
+  "experiment_id": "E6_clean_rare_analytic_readout",
+  "status": "COMPLETED",
+  "seed": 123,
+  "condition": "p_0.1",
+  "readout_probability": 0.1,
+  "config_sha256": "1195cf015984cd6edf19b0695736d5da7da5b3aabbe00fdb662a0e57f0c2b488",
+  "clean_manifest_sha256": "ea163e7353ba13abc5d1ee486baa19b445c9ea580660474c9cc2013e954dc29d",
+  "e1_manifest_sha256": "989e46f6f8aba6a7baf73f5829cb7d95f1347f2049eb70e91f926f1a5e2c71d9",
+  "artifact_sha256": {
+    "train": "91bfaccc58a5f8f01ec59f088ab3e76078dfc97b11a3af211d4a7eec54677661",
+    "validation": "20da08e5513943b558695f7477dcc27b721ad3e33eb1277e275cb6450759662e",
+    "test": "1293b6abb5ccd9e15afa86adf9da9f7c02d3a941b2a4ab6fac9480453a34ae44"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "preprocessing_sha256": "fe9b5ee655c075f4c60dc7c6e3bbceabee59f27de1d7364694483cbeaf14b6d6",
+  "legacy_cache_used": false,
+  "test_used_for_model_selection": false,
+  "finished_unix": 1793368784.8217144,
+  "landmark_coordinates_sha256": "552d4d14ba456851fb4b82f005c04cfc7ae9366b6ad39491d5e50fcd0ff688a8",
+  "kernel_identity_sha256": "d3756829c5da7df521dfbf599f89ce978fd9d71a6ad65d546114f4430b26ca07",
+  "kmm_sha256": "39ee1c7261998a229d553b0c3392813aee03e44329bc2108554929372aaeb394",
+  "nystrom_transform_sha256": "92c31a4b1956c270f4419b887e1bbec93bc7256bf94c6fdd8ee579817d01f424",
+  "selected_C": 5.0,
+  "selected_estimator_state_sha256": "7ff9f29f79678559763aa98143ccdb010155d6095b7f0e789db79c9ce03193af",
+  "final_test_estimator_state_sha256": "7ff9f29f79678559763aa98143ccdb010155d6095b7f0e789db79c9ce03193af",
+  "estimator_file_sha256": "f8aacf3ac6b9b09c039ad69bc6368ade826e3e1259add198298986c67fd52158",
+  "results_sha256": "f0a7e40ae60ec65800e3f792192d3e9057cd3d859018686d304f16c298c13a26",
+  "runtime_sec": 5.949737399991136
+}

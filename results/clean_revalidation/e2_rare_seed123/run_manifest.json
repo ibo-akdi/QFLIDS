@@ -1,0 +1,238 @@
+{
+  "experiment_id": "E2_rare_class_clean_multiseed_seed123",
+  "status": "FAILED",
+  "protocol": "rare_class_clean",
+  "seed": 123,
+  "config_path": "configs/e2_clean_rare_seed123_reference.yaml",
+  "config_sha256": "feac9b6ab41b2720a430e035d992c00640c8d7370c86e9513275ef91c28f39cc",
+  "reference_v1_config_sha256": "283e4f90112e2a3e5ce6be612b5a31339630e34d2aff6502d76427f75f034a55",
+  "clean_manifest_sha256": "ea163e7353ba13abc5d1ee486baa19b445c9ea580660474c9cc2013e954dc29d",
+  "e1_clean_manifest_sha256": "989e46f6f8aba6a7baf73f5829cb7d95f1347f2049eb70e91f926f1a5e2c71d9",
+  "data_artifacts": {
+    "train": "91bfaccc58a5f8f01ec59f088ab3e76078dfc97b11a3af211d4a7eec54677661",
+    "validation": "20da08e5513943b558695f7477dcc27b721ad3e33eb1277e275cb6450759662e",
+    "test": "1293b6abb5ccd9e15afa86adf9da9f7c02d3a941b2a4ab6fac9480453a34ae44"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "sample_feature_label_sha256": {
+    "train": "be3a171a3dcc3c821613dd95cf6e86c95a522a09e269feee6fb09e4d9d7fb4a0",
+    "validation": "8041fe93b743f8ab28b32802bb00cef2143c7a922286d5356029f488f6f21c0c",
+    "test": "6167b52103e5db91cd2648ecef1a119b167c2f114861d1421e424e5bdaf92b28"
+  },
+  "dataset_sizes": {
+    "train": 600,
+    "validation": 1000,
+    "test": 5000
+  },
+  "feature_count": 46,
+  "class_names_order": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web",
+    "BruteForce",
+    "Malware"
+  ],
+  "class_supports": {
+    "train": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "validation": {
+      "Benign": 20,
+      "DDoS": 546,
+      "DoS": 94,
+      "Mirai": 60,
+      "Recon": 100,
+      "Spoofing": 40,
+      "Web": 100,
+      "BruteForce": 20,
+      "Malware": 20
+    },
+    "test": {
+      "Benign": 100,
+      "DDoS": 2825,
+      "DoS": 501,
+      "Mirai": 300,
+      "Recon": 453,
+      "Spoofing": 200,
+      "Web": 433,
+      "BruteForce": 100,
+      "Malware": 88
+    }
+  },
+  "split_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "preprocessing": {
+    "method": "RobustScaler -> PCA(4) -> MinMaxScaler([0, pi])",
+    "fit_split": "train only",
+    "validation_test": "transform only",
+    "expected_e1_preprocessor_artifact_sha256": "fe9b5ee655c075f4c60dc7c6e3bbceabee59f27de1d7364694483cbeaf14b6d6",
+    "e1_preprocessor_sha256_verified": true,
+    "transform_only_equivalence": {
+      "train": {
+        "shape": [
+          600,
+          4
+        ],
+        "bitwise_equal_to_e1_encoded_artifact": true,
+        "finite": true
+      },
+      "validation": {
+        "shape": [
+          1000,
+          4
+        ],
+        "bitwise_equal_to_e1_encoded_artifact": true,
+        "finite": true
+      },
+      "test": {
+        "shape": [
+          5000,
+          4
+        ],
+        "bitwise_equal_to_e1_encoded_artifact": true,
+        "finite": true
+      }
+    }
+  },
+  "partition": [
+    {
+      "client_id": 0,
+      "n_samples": 204,
+      "partition_sha256": "9cf4b2b0a4105f059079284ac23e100a547a7bc9f485964f0c8e6e680806a6dd",
+      "class_supports": {
+        "Benign": 4,
+        "DDoS": 119,
+        "DoS": 22,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 4,
+        "Malware": 4
+      }
+    },
+    {
+      "client_id": 1,
+      "n_samples": 200,
+      "partition_sha256": "397afbed5e9277991b2bed215cfc7073df601340701b29d4d1cd11d15fd4aa98",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 119,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 17,
+        "Spoofing": 7,
+        "Web": 17,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    },
+    {
+      "client_id": 2,
+      "n_samples": 196,
+      "partition_sha256": "37560df36ed2582a69329dffbf168e782f9bda1fa4a748d3b7bb85685865aa96",
+      "class_supports": {
+        "Benign": 3,
+        "DDoS": 118,
+        "DoS": 21,
+        "Mirai": 10,
+        "Recon": 16,
+        "Spoofing": 6,
+        "Web": 16,
+        "BruteForce": 3,
+        "Malware": 3
+      }
+    }
+  ],
+  "partition_method": "iid_stratified",
+  "client_participation": {
+    "clients": [
+      0,
+      1,
+      2
+    ],
+    "clients_per_round": 3,
+    "rounds": 5,
+    "all_clients_every_round": true
+  },
+  "aggregations": [
+    "fed_sample",
+    "fed_class_noise"
+  ],
+  "optimizer": {
+    "name": "sgd",
+    "learning_rate": 0.2,
+    "local_epochs": 3,
+    "regularization": 0.2,
+    "multiclass_strategy": "crammer_singer",
+    "C": 5.0,
+    "class_weight": "balanced"
+  },
+  "nystrom": {
+    "rank": 16,
+    "kernel_subsample": 64,
+    "landmark_source": "synthetic",
+    "landmark_seed": 123
+  },
+  "quantum_kernel": {
+    "implementation": "src.quantum_kernel.compute_kernel_matrix; fixed 4-qubit IQP fidelity feature map",
+    "implementation_sha256": "a920d72872140cbba5b10a6c78edc522a17cf2ed3f95a9310f44a42f64b56a13",
+    "n_qubits_effective": 4,
+    "configured_kernel_type": "iqp_zzfm",
+    "configured_n_layers": 2,
+    "kernel_type_and_n_layers_passed_as_runtime_parameters": false,
+    "noise_enabled": false
+  },
+  "aggregation_definitions": {
+    "fed_sample": "normalized client sample-count weights only",
+    "fed_class_noise": "sample count multiplied by class-coverage^0.5 and structural kernel-quality^0.5, then normalized"
+  },
+  "checkpoint_selection": {
+    "primary": "validation fixed-9-class Macro-F1",
+    "secondary": "validation Balanced Accuracy",
+    "tertiary": "fewer rounds; exact ties retain earlier checkpoint",
+    "test_used_for_selection": false
+  },
+  "selected_validation_checkpoints": {},
+  "central_control": {
+    "model": "Nyström rank-16 precomputed-kernel SVC",
+    "C": 5.0,
+    "class_weight": "balanced",
+    "shared_landmarks_with_federated_models": true,
+    "optimization_equivalent_to_federated_sgd": false
+  },
+  "legacy_cache_used": false,
+  "output_directory": "C:\\Users\\acer\\OneDrive\\Masaüstü\\Proje\\QFL_IDS\\results\\clean_revalidation\\e2_rare_seed123",
+  "python": "3.10.0",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "pennylane": "0.42.3"
+  },
+  "started_utc": "2026-10-29T10:17:42Z",
+  "finished_utc": "2026-10-29T10:18:43Z",
+  "runtime_sec": 61.72953729999426,
+  "error_type": "KeyError",
+  "error": "'dataset_fingerprint_sha256'"
+}

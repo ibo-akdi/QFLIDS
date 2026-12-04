@@ -1,0 +1,64 @@
+{
+  "audit_date": "2026-10-28",
+  "source_split_rows": {
+    "train": 5491971,
+    "validation": 1176851,
+    "test": 1176851
+  },
+  "source_file_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "source_cross_split_unique_feature_vector_intersections": {
+    "train-validation": 57744,
+    "train-test": 57847,
+    "validation-test": 12422
+  },
+  "source_cross_split_feature_label_matches": {
+    "train-validation": 57744,
+    "train-test": 57847,
+    "validation-test": 12422
+  },
+  "source_cross_split_different_label_matches": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "source_within_split_duplicate_excess_rows": {
+    "train": 134565,
+    "validation": 6297,
+    "test": 6384
+  },
+  "archive_audit_count": 13,
+  "raw_46_feature_archives_verified": 12,
+  "nonraw_archives_not_verified": 1,
+  "archived_seed_counts": {
+    "42": {
+      "train_validation": 1,
+      "train_test": 0,
+      "validation_test": 1,
+      "test_duplicate_excess": 3
+    },
+    "123": {
+      "train_validation": 0,
+      "train_test": 2,
+      "validation_test": 2,
+      "test_duplicate_excess": 5
+    },
+    "2026": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0,
+      "test_duplicate_excess": 5
+    }
+  },
+  "same_feature_different_label_source_matches": 0,
+  "persistent_event_id_available": false,
+  "conclusion": "Exact content overlap verified; physical event identity remains NOT_VERIFIED.",
+  "extended_validation_data_reuse": {
+    "homogeneous_heterogeneous_noise_full_support": "All seed labels 42/123/2026 point to the same E1 seed-42 split artifact; these are not independent data seeds.",
+    "aggregation_robustness_full_support": "Run manifest points to E1 seed-42 split artifact across all seed labels; exact data repeats across labels.",
+    "subset_smoke": "180-row heldout subset indices were checked against E1 rare raw archive: train-validation=1, train-test=0, validation-test=0, test duplicates=0."
+  }
+}

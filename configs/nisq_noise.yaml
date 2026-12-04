@@ -1,0 +1,47 @@
+# QFL-IDS: NISQ Noise Experiment Configuration
+
+name: nisq_noise_sweep
+
+seeds: [42, 123, 2026]
+
+data:
+  n_train_quantum: 200
+  n_test_quantum: 80
+  n_val_quantum: 60
+  task: binary
+  n_pca_components: 4
+  random_seed: 42
+  check_leakage: true
+
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: true
+  p_depolarizing: 0.01
+  p_phase_damping: 0.005
+  p_amplitude_damping: 0.0
+  p_readout_error: 0.01
+  n_shots: 0
+  n_noise_samples: 30
+  n_noise_test_samples: 30
+
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: true
+  random_state: 42
+
+federated:
+  n_clients: 3
+  n_rounds: 3
+  aggregation: fed_class_noise
+  class_weight_exponent: 0.5
+  noise_weight_exponent: 0.5
+  kernel_subsample: 40
+  checkpoint_every: 0
+
+privacy:
+  mode: locality
+  dp_epsilon: .inf
+  dp_delta: 1.0e-5

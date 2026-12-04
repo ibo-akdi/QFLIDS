@@ -1,0 +1,60 @@
+# Rare-class-aware multiclass diagnostic; test priors are intentionally stratified.
+name: multiclass_rare
+seeds: [42, 123, 2026]
+
+data:
+  train_csv: ""
+  test_csv: ""
+  val_csv: ""
+  n_train_quantum: 600
+  n_test_quantum: 600
+  n_val_quantum: 400
+  n_train_classical: 5000
+  n_test_classical: 2000
+  min_samples_per_raw_label: 10
+  task: multiclass
+  n_pca_components: 4
+  angle_range_min: 0.0
+  angle_range_max: 3.14159265358979
+  pca_random_state: 42
+  stratify: true
+  random_seed: 42
+  check_leakage: true
+
+quantum:
+  n_qubits: 4
+  n_layers: 2
+  kernel_type: iqp_zzfm
+  noise_enabled: false
+  n_shots: 0
+  n_noise_samples: 30
+  n_noise_test_samples: 30
+
+svm:
+  C: 5.0
+  class_weight: balanced
+  probability: true
+  random_state: 42
+
+federated:
+  n_clients: 3
+  n_rounds: 5
+  client_fraction: 1.0
+  partition_type: iid
+  dirichlet_alpha: 0.5
+  aggregation: fed_class_noise
+  class_weight_exponent: 0.5
+  noise_weight_exponent: 0.5
+  kernel_sharing: support_vectors
+  n_nystrom_landmarks: 50
+  landmark_source: synthetic
+  kernel_subsample: 60
+  checkpoint_every: 0
+  random_client_selection: false
+  random_seed: 42
+
+privacy:
+  mode: locality
+  dp_epsilon: .inf
+  dp_delta: 1.0e-5
+  dp_clip_norm: 1.0

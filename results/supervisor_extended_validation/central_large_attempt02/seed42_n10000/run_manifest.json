@@ -1,0 +1,18 @@
+{
+  "status": "FAILED",
+  "output": "results\\supervisor_extended_validation\\central_large_attempt02\\seed42_n10000",
+  "data_manifest_sha256": "f95579820d29086481b4ff5c6717ad25636db51c02a26a0eef7ece07aa75a927",
+  "runner_sha256": "cf98e911a8d680927c8650fd298cedbdc183fd2d9c57c9cbaa3bba8b05350c86",
+  "planned_runs": [
+    {
+      "seed": 42,
+      "train_size": 10000
+    }
+  ],
+  "completed_runs": [],
+  "models_trained": true,
+  "failure_stage": "incomplete_before_model_results",
+  "failure_reason": "The 10k pilot made no observable progress after train-only preprocessing; the operator stopped the nonresponsive run. Root cause (including possible resource pressure) is unconfirmed. No completed model metrics/results were produced; no retry was performed.",
+  "model_results_completed": false,
+  "stopped_utc": "2026-11-07T07:17:30.395775+00:00"
+}

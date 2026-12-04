@@ -1,0 +1,178 @@
+{
+  "experiment_id": "E3_clean_rare_noniid_seed2026_alpha0.5",
+  "status": "COMPLETED",
+  "seed": 2026,
+  "alpha": 0.5,
+  "config_path": "configs/e3_clean_noniid_reference.yaml",
+  "config_sha256": "fa220505034e86b8ddb160a13452672ddbc410814daad9c2de97acc304246aa5",
+  "clean_manifest_sha256": "ad842c3da5c30dff133cfca16321bae97227bf296c0ab43a22c723f3fd034778",
+  "e1_manifest_sha256": "2b254606c878bd1bdecb6b1bbb01a50039ce774b4c59800fb7737d739175c8a0",
+  "data_artifact_sha256": {
+    "train": "b7c2f9682adc6830dfae001db9483c356febe9786fcf2c9a2a6f75047c8cfa62",
+    "validation": "96857f8ad72c52712c7417116d727105b1a1622b95b4c98b54b1416f56602a2d",
+    "test": "f4ec10c7929df5597e779505e1fe78d3393e2af7a7e1bae0fdbf122fb6d09046"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "preprocessing_sha256": "db9ce7b6f2cb06526cd952855a75e8ef986788c800f5bdda4cab63d63bb7136d",
+  "partition": {
+    "alpha": 0.5,
+    "seed": 2026,
+    "n_clients": 3,
+    "global_train_class_supports": {
+      "Benign": 10,
+      "DDoS": 356,
+      "DoS": 64,
+      "Mirai": 30,
+      "Recon": 50,
+      "Spoofing": 20,
+      "Web": 50,
+      "BruteForce": 10,
+      "Malware": 10
+    },
+    "clients": [
+      {
+        "client_id": 0,
+        "n_samples": 58,
+        "class_supports": {
+          "Benign": 1,
+          "DDoS": 0,
+          "DoS": 8,
+          "Mirai": 0,
+          "Recon": 2,
+          "Spoofing": 4,
+          "Web": 35,
+          "BruteForce": 6,
+          "Malware": 2
+        },
+        "class_proportions": {
+          "Benign": 0.017241379310344827,
+          "DDoS": 0.0,
+          "DoS": 0.13793103448275862,
+          "Mirai": 0.0,
+          "Recon": 0.034482758620689655,
+          "Spoofing": 0.06896551724137931,
+          "Web": 0.603448275862069,
+          "BruteForce": 0.10344827586206896,
+          "Malware": 0.034482758620689655
+        },
+        "class_diversity": 7,
+        "missing_classes": [
+          "DDoS",
+          "Mirai"
+        ],
+        "entropy_nats": 1.2993906404144222,
+        "normalized_entropy": 0.5913781658084872,
+        "jsd_to_global_nats": 0.3624917932977809,
+        "partition_sha256": "6d735399f893e516e1dce5823692d8a3dad6fd19322902b3778208f549d5a1fa"
+      },
+      {
+        "client_id": 1,
+        "n_samples": 119,
+        "class_supports": {
+          "Benign": 8,
+          "DDoS": 46,
+          "DoS": 3,
+          "Mirai": 17,
+          "Recon": 32,
+          "Spoofing": 5,
+          "Web": 4,
+          "BruteForce": 0,
+          "Malware": 4
+        },
+        "class_proportions": {
+          "Benign": 0.06722689075630252,
+          "DDoS": 0.3865546218487395,
+          "DoS": 0.025210084033613446,
+          "Mirai": 0.14285714285714285,
+          "Recon": 0.2689075630252101,
+          "Spoofing": 0.04201680672268908,
+          "Web": 0.03361344537815126,
+          "BruteForce": 0.0,
+          "Malware": 0.03361344537815126
+        },
+        "class_diversity": 8,
+        "missing_classes": [
+          "BruteForce"
+        ],
+        "entropy_nats": 1.6341269080054963,
+        "normalized_entropy": 0.7437232064765139,
+        "jsd_to_global_nats": 0.08300298460870874,
+        "partition_sha256": "2257164e08a210c664f152908737b8bcabbc125def05219bdd9bd6319ae06de0"
+      },
+      {
+        "client_id": 2,
+        "n_samples": 423,
+        "class_supports": {
+          "Benign": 1,
+          "DDoS": 310,
+          "DoS": 53,
+          "Mirai": 13,
+          "Recon": 16,
+          "Spoofing": 11,
+          "Web": 11,
+          "BruteForce": 4,
+          "Malware": 4
+        },
+        "class_proportions": {
+          "Benign": 0.002364066193853428,
+          "DDoS": 0.7328605200945626,
+          "DoS": 0.12529550827423167,
+          "Mirai": 0.030732860520094562,
+          "Recon": 0.037825059101654845,
+          "Spoofing": 0.026004728132387706,
+          "Web": 0.026004728132387706,
+          "BruteForce": 0.009456264775413711,
+          "Malware": 0.009456264775413711
+        },
+        "class_diversity": 9,
+        "missing_classes": [],
+        "entropy_nats": 1.0111719527338152,
+        "normalized_entropy": 0.4602041881215884,
+        "jsd_to_global_nats": 0.021755237983400268,
+        "partition_sha256": "aab01de42683e874415ba5e1b5b0043803ad3ffab3c2b31b427fc375820f847e"
+      }
+    ],
+    "heterogeneity": {
+      "client_size_coefficient_of_variation": 0.7981958823914508,
+      "sample_weighted_normalized_client_entropy": 0.5291156112717155,
+      "sample_weighted_client_jsd_to_global_nats": 0.06684057474447658,
+      "missing_client_class_pairs": 3,
+      "empty_client_rebalances": []
+    },
+    "partition_fingerprint_sha256": "b613dce1caad4b05bde1536a81b22fa3909688bdcdcdae9eaaae4cb73fd8938b",
+    "all_train_rows_exactly_once": true,
+    "partition_policy": "src.data_pipeline.dirichlet_partition; class-wise Dirichlet draws; empty-only one-row rebalance logged"
+  },
+  "aggregations": [
+    "fed_sample",
+    "fed_class_noise"
+  ],
+  "legacy_cache_used": false,
+  "started_utc": "2026-10-29T13:22:32Z",
+  "finished_utc": "2026-10-29T13:24:03Z",
+  "selected_checkpoints": {
+    "fed_sample": 5,
+    "fed_class_noise": 5
+  },
+  "method_provenance": {
+    "fed_sample": {
+      "partition_fingerprint": "b613dce1caad4b05bde1536a81b22fa3909688bdcdcdae9eaaae4cb73fd8938b",
+      "landmark_sha256": "d1c858f23e66dbea43465cea9c3779235a2e24f8f7b1f5101c73480004dd7da3",
+      "nystrom_transform_sha256": "6206d657424c46d03443bb50f25f67c0a9238d45a3fcfb29699cda8ddefcd477",
+      "initial_state_hash": "6510a0254576"
+    },
+    "fed_class_noise": {
+      "partition_fingerprint": "b613dce1caad4b05bde1536a81b22fa3909688bdcdcdae9eaaae4cb73fd8938b",
+      "landmark_sha256": "d1c858f23e66dbea43465cea9c3779235a2e24f8f7b1f5101c73480004dd7da3",
+      "nystrom_transform_sha256": "6206d657424c46d03443bb50f25f67c0a9238d45a3fcfb29699cda8ddefcd477",
+      "initial_state_hash": "6510a0254576"
+    }
+  },
+  "initial_model_state_hash": "6510a0254576",
+  "test_used_for_checkpoint_selection": false,
+  "results_sha256": "bee5cd7b61f3306c041e939e96029be8f855345b2d505dd1031edae04f616765"
+}

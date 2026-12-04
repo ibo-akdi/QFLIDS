@@ -1,0 +1,34 @@
+{
+  "experiment_id": "E6_clean_rare_analytic_readout",
+  "status": "COMPLETED",
+  "seed": 2026,
+  "condition": "p_0.01",
+  "readout_probability": 0.01,
+  "config_sha256": "1195cf015984cd6edf19b0695736d5da7da5b3aabbe00fdb662a0e57f0c2b488",
+  "clean_manifest_sha256": "ad842c3da5c30dff133cfca16321bae97227bf296c0ab43a22c723f3fd034778",
+  "e1_manifest_sha256": "2b254606c878bd1bdecb6b1bbb01a50039ce774b4c59800fb7737d739175c8a0",
+  "artifact_sha256": {
+    "train": "b7c2f9682adc6830dfae001db9483c356febe9786fcf2c9a2a6f75047c8cfa62",
+    "validation": "96857f8ad72c52712c7417116d727105b1a1622b95b4c98b54b1416f56602a2d",
+    "test": "f4ec10c7929df5597e779505e1fe78d3393e2af7a7e1bae0fdbf122fb6d09046"
+  },
+  "source_csv_sha256": {
+    "train": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04",
+    "validation": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8",
+    "test": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+  },
+  "preprocessing_sha256": "db9ce7b6f2cb06526cd952855a75e8ef986788c800f5bdda4cab63d63bb7136d",
+  "legacy_cache_used": false,
+  "test_used_for_model_selection": false,
+  "finished_unix": 1793368939.1638174,
+  "landmark_coordinates_sha256": "108944430212bdca8e52c1fbebcf1a842bab692fd1bf6c7aaad49b5cf1d37b9f",
+  "kernel_identity_sha256": "21e73405497a4f0a70b978b31f6d5361adbfe95c4a1f3bf24e39e8de54212ce9",
+  "kmm_sha256": "c77fe25469d1892b3a1614e4d8a4140cbf4aa2608fd3770b388caade4f190e2f",
+  "nystrom_transform_sha256": "2297e401e7a628d2be6a7c61495dc37e3df4a735801a9ded3302b1b2190252af",
+  "selected_C": 10.0,
+  "selected_estimator_state_sha256": "2e33e507f545345645261263f4f0c807ebfee0639062ddfb7b9bb89c7616f055",
+  "final_test_estimator_state_sha256": "2e33e507f545345645261263f4f0c807ebfee0639062ddfb7b9bb89c7616f055",
+  "estimator_file_sha256": "4aac075da97eded09a4e755118a8efa37cf2cdda3eb9dac95d55cb5e7be8f0e1",
+  "results_sha256": "07c9c62b65c1d93923713ddab6af4c637d8629b3f87fdaf8fda723248edeb541",
+  "runtime_sec": 6.161327700014226
+}
