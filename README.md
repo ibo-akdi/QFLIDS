@@ -22,7 +22,7 @@ The study characterises a software pipeline that combines a **fixed 4-qubit quan
 | `results/clean_revalidation/` | Run manifests, metrics, per-class reports and confusion matrices for the clean E1, E2, E3, E5 and E6 runs (kernel matrices and model checkpoints are not included; see [Artefact availability](#artefact-availability)). |
 | `results/supervisor_extended_validation/` and `SUPERVISOR_EXTENDED_VALIDATION/` | 20-seed extension (central models at N = 600–4,800 and federated E2), batch manifests, runner and report scripts, technical diagnosis of the 10k–50k attempts. |
 | `SUPERVISOR_REVISION/` | Supervisor-requested checks: label mapping (34 → 9), split/leakage audit, sample-size study, E5 mechanism verification. |
-| `results/ablation_review_20261130/` | Section 4.7 ablations (PCA dimension, kernel bandwidth, Nyström rank and landmark source, central linear reference). |
+| `results/ablation_review_20261130/` | Section 4.7 ablations (PCA dimension, kernel bandwidth, Nyström rank and landmark source, central linear reference) and the federated optimisation-budget runs for E2 and E3 (`fed_budget*.py`, `ablation_E_*.csv`). |
 | `docs/reports/` | Experiment reports for the clean protocol (preflight, readiness, results and comparison reports for E1–E6). |
 | Root `run_*.py`, `adim*.py`, `test_adim*.py` | Earlier (pre-clean-protocol) entry points kept for history; the reported results come from the clean runners above. |
 
@@ -50,7 +50,9 @@ The 34 raw labels are mapped to 9 fixed classes (Benign, DDoS, DoS, Mirai, Recon
 
 ## Reproducing the experiments
 
-Every clean runner validates source fingerprints, schemas, class supports and zero cross-split overlap before running, refuses to overwrite an existing output directory, and supports `--dry-run` (validation only) and `--execute`. Choose a **new** output directory under `results/clean_revalidation/`.
+Every clean runner validates source fingerprints, schemas, class supports and zero cross-split overlap before running, refuses to overwrite an existing output directory, and supports `--dry-run` (validation only) and `--execute`.
+
+**Note.** The clean runners are fail-closed by design: the E2/E3/E5/E6 runners only accept the pinned output paths of the recorded runs and refuse to re-execute completed reference seeds, and the recorded manifests store Windows-style paths (the runs were executed on Windows). The commands below therefore document how the recorded outputs were produced; on a fresh checkout they will stop at preflight. To re-run the federated pipeline independently, use the verification drivers in `results/ablation_review_20261130/` (`fed_budget.py` for E2, `fed_budget_e3.py` for E3), which call the same library functions and reproduce the recorded E2 and E3 test results exactly with the recorded budget (see [Ablations](#ablations-section-47)).
 
 ```bash
 # E1 – central baselines (11 models), Rare-Class seed 42
@@ -83,6 +85,12 @@ python run_abl.py    # PCA dimension k ∈ {4,6,8} × angle scale c → ablation
 python run_abl2.py   # larger angle scales → ablation_A2.csv
 python run_abl3.py   # Nyström rank and landmark source → ablation_B.csv
 python run_abl4.py   # central Weston–Watkins squared-hinge GD reference → ablation_D.csv
+cd ../..
+# Federated optimisation budget (project library; default arguments reproduce the recorded runs exactly)
+python results/ablation_review_20261130/fed_budget.py --seed 42 --agg fed_sample --out e2_s42.json
+python results/ablation_review_20261130/fed_budget_e3.py --seed 42 --alpha 1 --agg fed_sample --out e3_s42.json
+python results/ablation_review_20261130/fed_budget.py --seed 42 --agg fed_sample --rounds 20 --local-steps 15 \
+    --lr 1.0 --reg 0.0 --subsample 64 --out e2_s42_tuned.json
 ```
 
 These scripts re-implement the project's feature map, preprocessing and Nyström rule with NumPy statevectors and use the sampled splits in `results/clean_revalidation/e1_rare_seed*/data/`. `validate.py` checks that they reproduce the recorded results exactly before the ablations are interpreted.
@@ -108,7 +116,7 @@ pytest tests -q
 - Seeds are repeated samples from the same CICIoT2023 pool, not independent datasets. CICIoT2023 has no persistent event identifier, so row-level overlap control does not prove event-level independence.
 - Rare-Class quota sampling does not represent natural attack prevalence; Rare-Class and Natural results must not be pooled.
 - Raw-46-feature tree models and PCA4 models have different feature budgets.
-- Federation is a single-process simulation without network, device isolation or secure aggregation; the federated arms were trained with an untuned 15-step budget, and preprocessing was fitted centrally on the pooled training split.
+- Federation is a single-process simulation without network, device isolation or secure aggregation, and preprocessing was fitted centrally on the pooled training split. The main federated runs (E2, E3, E5) used an untuned 15-step budget; a validation-tuned 300-step budget is reported for E2 and E3 in Section 4.7 (E2 federated Macro-F1 0.250 vs. 0.181 for the central Nyström SVC), not for E5.
 - E5 ε values are update-transfer accounting parameters under the stated assumptions, **not** an end-to-end differential privacy guarantee.
 - E6 is an analytic readout model; it contains no finite-shot, gate noise or QPU experiments.
 - The results do not demonstrate quantum advantage; under matched inputs the fixed quantum kernel performs on par with a classical RBF kernel, and the PCA4 representation is the main source of performance loss (Section 4.7).
@@ -128,7 +136,7 @@ pytest tests -q
 
 ## Use of generative AI
 
-Generative AI tools were used during preparation, as declared in the manuscript. In particular, the Section 4.7 ablation scripts in `results/ablation_review_20261130/` were written and executed with Anthropic Claude at the authors' request and under their supervision; they reproduce the recorded E1 and E2 results exactly (`validate.py`) before any ablation is reported.
+Generative AI tools were used during preparation, as declared in the manuscript. In particular, the Section 4.7 ablation and optimisation-budget scripts in `results/ablation_review_20261130/` were written and executed with Anthropic Claude at the authors' request and under their supervision; they reproduce the recorded E1, E2 and E3 results exactly before any new result is reported.
 
 ## Citation
 
